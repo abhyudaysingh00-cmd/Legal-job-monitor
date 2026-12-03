@@ -1,113 +1,64 @@
-# Legal Job Digest — 2026-12-01
+# Legal Job Digest — 2026-12-03
 
 <details><summary>⚠ 1 issue(s) this run — click to expand</summary>
 
-- **Scoring:** batch 0 failed on all providers: Unterminated string starting at: line 1 column 538 (char 537)
+- **Bar and Bench:** feed returned 0 items — feed URL may have moved
 
 </details>
 
-## ⚠ 15 listing(s) need manual review (scoring failed)
+**3 relevant new listing(s) found.**
 
-### [Legal Research](https://internshala.com/internship/detail/work-from-home-legal-research-internship-at-lex-lumen-research-journal1796099942)
-- **Company:** Lex Lumen Research Journal
-- **Source:** Internshala (legal)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-multiple-locations-at-advocate-anand-duggal1796104369)
-- **Company:** Advocate Anand Duggal
-- **Source:** Internshala (legal)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-mumbai-at-wisdom-legal1796041131)
-- **Company:** Wisdom Legal
-- **Source:** Internshala (legal)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Accounts](https://internshala.com/internship/detail/accounts-internship-in-mumbai-at-mason-home1794381475)
-- **Company:** Mason Home
-- **Source:** Internshala (corporate-law)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-delhi-at-sidhhanth1796147610)
-- **Company:** Sidhhanth
+### [SEBI/Securities Law](https://internshala.com/internship/detail/work-from-home-sebi-securities-law-internship-at-grivaa-consultancy-services1796202110)
+- **Company:** Grivaa Consultancy Services
 - **Source:** Internshala (legal-research)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
+- **Fit score:** 7/10
+- **Why:** Aligns well with the candidate's target interest in SEBI and securities law compliance.
 
-### [Law/Legal](https://internshala.com/internship/detail/work-from-home-law-legal-internship-at-honhr1796120170)
-- **Company:** Honhr
-- **Source:** Internshala (legal-research)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Intern Assistant Director](https://internshala.com/internship/detail/intern-assistant-director-internship-in-mumbai-at-madmidaas-films1794978365)
-- **Company:** Madmidaas Films
-- **Source:** Internshala (company-secretary)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Fashion Design](https://internshala.com/internship/detail/fashion-design-internship-in-kolkata-at-studio-anyaani-private-limited1796105930)
-- **Company:** Studio Anyaani Private Limited
-- **Source:** Internshala (company-secretary)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Teacher](https://internshala.com/internship/detail/teacher-internship-in-delhi-at-milestone1795433284)
-- **Company:** Milestone
-- **Source:** Internshala (company-secretary)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Fundraising](https://internshala.com/internship/detail/work-from-home-part-time-fundraising-internship-at-basti-ki-pathshala-foundation1796129931)
-- **Company:** Basti Ki Pathshala Foundation
-- **Source:** Internshala (company-secretary)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Marketing](https://internshala.com/internship/detail/marketing-internship-in-bangalore-at-wakefit-innovations-private-limited1796122499)
-- **Company:** Wakefit Innovations Private Limited
-- **Source:** Internshala (company-secretary)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Artificial Intelligence (AI)](https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-pune-at-nobrokerhood1796106367)
-- **Company:** NoBrokerHood
-- **Source:** Internshala (company-secretary)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Marketing](https://internshala.com/internship/detail/marketing-internship-in-pune-at-firstcry1796041322)
-- **Company:** FirstCry
-- **Source:** Internshala (company-secretary)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Risk (Fraud Control Unit)](https://internshala.com/internship/detail/risk-fraud-control-unit-internship-in-gurgaon-at-pramerica-life-insurance1795802979)
-- **Company:** Pramerica Life Insurance
-- **Source:** Internshala (company-secretary)
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
-
-### [Lawctopus’ Online Winter Training Program [Jan 5 – Feb 5; Top Performer Gets Internship at LLS]: EARLY BIRD OFFER TILL Dec 5!](https://www.lawctopus.com/lawctopus-online-winter-training-program-2027/)
+### [Internship Opportunity at NC Legal, Advocates & Solicitors [1 Position; Virtual]: Apply Now!](https://www.lawctopus.com/internship-opportunity-at-nc-legal-advocates-solicitors-virtual-dec-2026/)
 - **Company:** See listing
 - **Source:** Lawctopus
-- **Note:** ⚠ Not scored — API error, needs manual review: Unterminated string starting at: line 1 column 538 (char 537)
+- **Fit score:** 6/10
+- **Why:** Virtual internship at a law firm/solicitors office, offering flexible remote work suitable for a candidate based in Lucknow.
 
-**1 relevant new listing(s) found.**
-
-### [Intern - Cam Corporate](https://chrysallispreprod.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b07ee6582363)
-- **Company:** Cyril Amarchand Mangaldas
-- **Source:** Firm: Cyril Amarchand Mangaldas
-- **Fit score:** 9/10
-- **Why:** This corporate intern role at a top-tier firm like CAM perfectly aligns with the candidate's desired practice areas (corporate law, M&A) and preference for Tier-1 firms and entry-level roles.
+### [JOB POST: IPR Lawyers at DJS Legal, Gurgaon [4 Vacancies; Salary of INR 20k–35k/Month]: Apply Now!](https://www.lawctopus.com/job-post-ipr-lawyers-at-djs-legal-gurgaon/)
+- **Company:** See listing
+- **Source:** Lawctopus
+- **Fit score:** 5/10
+- **Why:** IPR role requiring junior PQE, offering some corporate-adjacent exposure, but candidate prefers general corporate/M&A/IBC.
 
 
-<details><summary>15 lower-relevance listings (click to expand)</summary>
+<details><summary>31 lower-relevance listings (click to expand)</summary>
 
-- [CfP: International Conference on Intersectional Perspectives on Human Rights in Literature and Language, Bennett University, Noida [February 25-26]: Submit by Dec 15](https://www.lawctopus.com/cfp-int-conf-on-intersectional-perspectives-on-human-rights-in-literature-language-bennett-university/) — See listing (score: 1)
-- [Legal Internship Opportunity at Sumeet Singh & Associates, Gurugram [Litigation Team]: Apply Now!](https://www.lawctopus.com/legal-internship-opportunity-at-sumeet-singh-associates-gurugram/) — See listing (score: 2)
-- [CfP: 5th International Conference on Law in the Age of AI and Emerging Technologies by Jus Corpus [Virtual; Dec 19 – 20]: Submit Abstract by Dec 8](https://www.lawctopus.com/cfp-5th-international-conference-law-age-ai-emerging-technologies-by-jus-corpus/) — See listing (score: 2)
-- [The Constitution 360° Quiz Competition-2026 by Setu Charitable Trust [Online; Cash Prizes Worth Rs. 10k; Internship Opportunity]: Register by Dec 10](https://www.lawctopus.com/the-constitution-360-quiz-competition-2026-by-setu-charitable-trust/) — See listing (score: 3)
-- [CfP: International Journal for Legal Research and Analysis [Vol. 2, Issue 7] | MANUPATRA, ROAD & Google Scholar Indexed | ₹15K Prize & Free DOI | Submit by Dec 4](https://www.lawctopus.com/call-for-papers-ijlra-vol-2-issue-7/) — See listing (score: 1)
-- [Internship Experience @ IndiaLaw LLP, Apeejay Chambers, Mumbai; Worked on Criminal Litigation, Legal Research, Drafting & Section 138 NI Act Cases; Stipend of Rs. 5k](https://www.lawctopus.com/internship-experience-indialaw-llp-apeejay-chambers-mumbai/) — See listing (score: 1)
-- [International FDP on Research, Writing, & Publishing in Law and Social Sciences by SHM Law College, Pune & CLRS [Online; Dec 14-20; Speakers from 5 Countries]: Register by Dec 10](https://www.lawctopus.com/international-fdp-on-research-writing-publishing-in-law-and-social-sciences/) — See listing (score: 1)
-- [Senior Associate (Tax) Vacancy At Ernst & Young [Mumbai; Apply Now] - Live Law](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNEw4c2ZZNnQ2NUFGZHRNcDV1MGk0QXBHdGJrWnNhMjV1U1NpUEFfbjRWaWdxaEhBUzNLM2RKQkY0YnRzcDJBd3NhN25pSFRjMWZWRXFUalhSSktYSzJwUGVISjRaQzAycTBGcDdSNFMzZExRb1huWmlKLXU3dEw5eHZSMlVkY01Tak5ULXEwZVZUbU54NjlvNmtsZTfSAZwBQVVfeXFMTTRMOHNmWTZ0NjVBRmR0TXA1dTBpNEFwR3Ria1pzYTI1dVNTaVBBX240VmlncWhIQVMzSzNkSkJGNGJ0c3AyQXdzYTduaUhUYzFmVkVxVGpYUkpLWEsycFBlSEo0WkMwMnEwRnA3UjRTM2RMUW9YblppSi11N3RMOXh2UjJVZGNNU2pOVC1xMGVWVG1OeDY5bzZrbGU3?oc=5) — See listing (score: 3)
-- [Consultant (Legal) Vacancy At Ministry Of External Affairs - Live Law](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3NpVGxlYXZUSDJoT2JQemNjRWl5RnNhbnZzRXdMd1BnNG9QVnlRMHFRUTNEX1AtSlpKc2lKRmZGLS1nV1ZBTXpER24xYWI0QmE5T3U5MHJBMlpZdHp1eEhYUF84UWNPQXJiRGN0a1RDMGdSSWlpZWxYano0eUx4eUpOYmgyb014Slg0RjVTZ2VJei0tQ1UtX1VnLUIwM0XSAaQBQVVfeXFMT1hQLTM5Tkl1NlJJV3p2elV4YzNMVHlucXBMemdocm5INElKTWltd09YY3pmY0c1RUNld0ppNzhLVHl2Q2o4dy1rWEJmUG9BcDZSZUJESHAyZHVQTEJDNDRYT1RXZHNTMVE4bHRVTlExUjFJMEN1dHBWWWpoTm9qQlVoQmJ1RmdqQ0FwbklKN2pjMlJBZUw1QkV2ZS16eFU4aTdFZ1k?oc=5) — See listing (score: 2)
-- [Support Person Vacancy At District Child Protection Unit, Tiruppathur - Live Law](https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0U5TUozZlNpNTR0M3FoMVlPMVcwZWdZN1dqWmZPalhpaVdqNEJnQkFqYVp2MGgteUtwTjNUNzZIOFI5ZXZ2Y3RWZWpiRl8xb2J3b2JmWWFBejY1ZndkcnJyTHQzTkppWnotY0pZSWI0YnA3eWtJMTRzZW00b3BlNHdvamlJNTZ2WW5wVm5VWTI0aU9UbWVTUksteFROTzBnQUU1N1Vka3NKNnMxTnlV0gG0AUFVX3lxTE5JYjB6c1JVS01EMGlmZkZqWEo1UUtvRXc4UG9Zd29CTkdzZXd5MU9JMm9UMU5qUUxfYU9kUVp0c1Zja3lkbXBRQ0JncUQ5aHBVUnpfbjFLWDZzdnRVWG5WZzYwTERRTkd0TWZhR1k5R2dSc2tCM2hzTWY3Rl9JRjdJZ29CQ3E2cWRDSEt2Q1JuUWwwTmRnQ0F3ZTJwSlZmY2Z4bGN0OGRTTWRxLWhZY1ktR1J2Ng?oc=5) — See listing (score: 0)
-- [Senior Public Prosecutor Vacancy At Narcotics Control Bureau (NCB) - Live Law](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbjlUMldZYlhPZmV3eGlYYWNmODJJdmxnWTFoRDB2bHUxNXo2ZkxmYzBvR094UGh6UnA1aWVWdnYwVnVMTVFfWXMxT3FYNlFrNTZybTRzaHF5Y2oydllIS2NKTzllc1ZHQmEzUDIxYXRzWlF6SWtqVTV6SmE4UFo2NjdZUlZwbVZDQ0Nva21xclRjcGs4am1pTE4tV2pMcElmZEx4aFJLV3l4d9IBrwFBVV95cUxPTXhOdGZoTy1kMTF5WG5iRU93WUUwWDd6UmNOZ1gtaC1pZmtTSXYwcDBFLTlTbGFHRi1UTDFjUzZqUUFWYXBLQTJHUEdFU1pqOF8yR1lGRGNaWVdrYThnWjl6cXMycTJGbG0wQ3lRZVR5ZEpyTEVHQWs4bWplbFZoazRaa1ZrM1QzakxSNGljOHVQSEpLMmFEOTNMYWtISmhONEk2SHJrYXJSX09CX1VZ?oc=5) — See listing (score: 0)
-- [Assistant Director (Law) Vacancy At Uttarakhand Electricity Regulatory Commission - Live Law](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTTU2Q19wRVA0b216eDJjX3M2YWJKcGtUSUVFb2JZZ1prWElTcGRILTBMRGtrTGZRcjVuWXJyVGVESm1zbHpraFA1TFZXa0o2eG5wYVNma1pIRDJfcGpZOGpEWDZDejBUZUFEbnVUV194SFptVkhXeXdjcG1BSkktcERTYk1BRHhBTTI0cHFZaFJNTTZlcGQ5dVVGQThUV2ttZ2dDazB2SnRBajRJMGVHUnY5Y0R1cHRvOWFqdGdR0gHDAUFVX3lxTFAzZjh5SWwtYU5PLTZMZlIzaXVEYzNDR2VXSGUtR0ZwRDU4VjBuNndGNFprZ3Z2WG9LQ1M0Y3FZS1l3VjJnWXJIWXBkVk9BLUZZNEpvSmhFWDd5NXNKUjRYOUhTN05LdTZ6WWVBNFhXd20tTXZydE1ncndzMEJFdThzd2RNMjNWVDhrTnpobFhnMmFHejJ4QVBCd2FnRUZnTTVOMlJGZ3d6UlRWR0ppTHgwc1VtY0NVSUxJTDN6b0Nuc1AtUQ?oc=5) — See listing (score: 2)
-- [Read all Latest Updates on and about Research Associate - Live Law](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PQ0hKcjVKaVI5LS1CbEpLTmVEVFFMYm0wTURPb1ZmT3J0V1hCZzZULXd1cmlHUWVCd1lWblIzem9oYl8wUjhhMTBWNHFYSzFmbTE0TzhBRWFtUQ?oc=5) — See listing (score: 1)
-- [9th ICC India Conference on International Arbitration to be held in New Delhi on 27 February 2027; Early Bird registrations open until 18 December](https://www.scconline.com/blog/post/2026/12/01/9th-icc-india-conference-international-arbitration-new-delhi-2027/) — See listing (score: 1)
-- [Call for Registration | Concilium’26: Bridging Academia & Practice  Contemporary Issues in International Trade Law, CIRIL, NLSIU Bengaluru; 5 December 2026](https://www.scconline.com/blog/post/2026/12/01/concilium-2026-international-trade-law-conference-nlsiu-bengaluru/) — See listing (score: 1)
+- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-thane-at-sapna-jagtap1796209687) — Sapna Jagtap (score: 2)
+- [Company Secretary (CS)](https://internshala.com/internship/detail/company-secretary-cs-internship-in-mumbai-at-l-k-jain1793859200) — L. K. Jain (score: 3)
+- [Company Secretary (CS)](https://internshala.com/internship/detail/company-secretary-cs-internship-in-gorakhpur-at-atulya-consultancy-services1794291056) — Atulya Consultancy Services (score: 3)
+- [Internal Audit & Taxation Complaince Associate](https://internshala.com/internship/detail/internal-audit-taxation-complaince-associate-internship-in-nagpur-at-arth-venture-partners1794927042) — Arth Venture Partners (score: 4)
+- [Company Secretary (CS) & Corporate Compliance](https://internshala.com/internship/detail/company-secretary-cs-corporate-compliance-internship-in-mumbai-at-movi-ecoserve-private-limited1794571230) — Movi Ecoserve Private Limited (score: 3)
+- [Product Analyst](https://internshala.com/internship/detail/product-analyst-internship-in-panjim-at-acies-consulting-llp1794558964) — Acies Consulting LLP (score: 1)
+- [Law Officer](https://internshala.com/internship/detail/law-officer-internship-in-noida-at-grivaa-consultancy-services1796195714) — Grivaa Consultancy Services (score: 4)
+- [RERA Legal Intern](https://internshala.com/internship/detail/work-from-home-rera-legal-intern-internship-at-grivaa-consultancy-services1796195656) — Grivaa Consultancy Services (score: 2)
+- [Legal Department](https://internshala.com/internship/detail/part-time-legal-department-internship-in-multiple-locations-at-grivaa-consultancy-services1796202238) — Grivaa Consultancy Services (score: 3)
+- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-noida-at-grivaa-consultancy-services1796194619) — Grivaa Consultancy Services (score: 3)
+- [Inside Sales (Full time)](https://internshala.com/internship/detail/inside-sales-full-time-internship-in-mumbai-at-hiwi-forex-services-limited1795768817) — HiWi Forex Services Limited (score: 0)
+- [Architecture](https://internshala.com/internship/detail/architecture-internship-in-multiple-locations-at-rsaa-studio1795659378) — Rsaa Studio (score: 0)
+- [Inside Sales Executive](https://internshala.com/internship/detail/inside-sales-executive-internship-in-gurgaon-at-consultbae1796192542) — ConsultBae (score: 0)
+- [Presales Executive (Online)](https://internshala.com/internship/detail/presales-executive-online-internship-in-pune-at-prop-pie-fractional-ownership-for-real-estate1794402125) — Prop Pie - Fractional Ownership For Real Estate (score: 1)
+- [Talent Acquisition](https://internshala.com/internship/detail/talent-acquisition-internship-in-bangalore-at-firstsource-solution-limited1796198780) — Firstsource Solution Limited (score: 1)
+- [Talent Management Intern](https://internshala.com/internship/detail/talent-management-intern-internship-in-multiple-locations-at-network181796188329) — Network18 (score: 1)
+- [2nd National Internship & Training Programme (NITP 2.0) by Vidhishala [Virtual; Dec 12-Jan 12]: Apply by Dec 9!](https://www.lawctopus.com/2nd-national-internship-training-programme-nitp-2-0-by-vidhishala/) — See listing (score: 4)
+- [Call for Papers: National Journal for Legal Research and Innovative Ideas [Vol. VII, Issue I; Peer-Reviewed; Multidisciplinary]: Submit Now!](https://www.lawctopus.com/call-for-papers-national-journal-for-legal-research-and-innovative-ideas-vol-vii-issue-i/) — See listing (score: 2)
+- [Research Internship at Centre for Civil Society, Delhi [2 – 4 Months; Offline]: Apply Now!](https://www.lawctopus.com/research-internship-at-centre-for-civil-society-delhi/) — See listing (score: 2)
+- [JOB POST: Assistant Manager – Legal at Aditya Birla Fashion and Retail Ltd., Mumbai [6 – 10 PQE; Offline]: Apply Now!](https://www.lawctopus.com/job-post-assistant-manager-legal-at-aditya-birla-fashion-and-retail-ltd-mumbai/) — See listing (score: 2)
+- [Internship Experience @ Tripaksha Litigation, New Delhi, Prepared Case Briefs, Learned Court Procedures, Filing & Adjournment Processes; No Stipend; Court Travel Expenses Reimbursed {S}](https://www.lawctopus.com/internship-experience-tripaksha-litigation-new-delhi-prepared-case-briefs/) — See listing (score: 1)
+- [Internship Opportunity at IPRG India Research [45 Days]: Apply by Dec 10](https://www.lawctopus.com/internship-opportunity-at-iprg-india-research-january-2027/) — See listing (score: 3)
+- [CfP: Journal of Multi-Disciplinary Legal Research [Vol. 4, Issue 1] | MANUPATRA & Google Scholar Indexed | 15+ Databases | Free DOI | Submit by Dec 9](https://www.lawctopus.com/cfp-journal-of-multi-disciplinary-legal-research-vol-4-issue-1/) — See listing (score: 2)
+- [Nuremberg Summer Academy for Young Professionals 2027 by International Nuremberg Principles Academy [Hybrid; Aug 9 – 13; International Criminal Law]: Apply by Dec 23](https://www.lawctopus.com/nuremberg-summer-academy-for-young-professionals-2027/) — See listing (score: 1)
+- [Senior Manager (HR) Vacancy At Ernst & Young - Live Law](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHRzOFI1cWNDN3p0MWhhNVVMYnRWX1BQbGZlNDF1NXVyZmpHWEJidzNIR19Wbmd3TkVsRU5sQ2ZXV1lyc2M3MVVHTFBDeUNBVXZlZGMtcE9WY2IxUFZ1ZEVPWEJXSTNNbXRoVy14U2ZrOEt2amZzZkJYSHZITHhTQkF2NVZ1Z0RvSHfSAY8BQVVfeXFMUFFraFJpLUNBNF8xSncyUU9xMWFTX2dZRFlxZTdNeVNST2tyUlpQS1o2Tmc1WlNHTUxraVFDaUlKZ1Z3aVlxcC1ES3Z0Z09RMGpSTHZaaWpSbkJCWW5iLW5lU000N29ZY3MtZjVzN1hNeC1pVDhjTmVEWlR6dTNldG5IWG04eGNZMWhkS1lOTmc?oc=5) — See listing (score: 1)
+- [Consultants/Legal Experts Vacancy At Narcotics Control Bureau (NCB) - Live Law](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWUtlN0lJOVVTcFN1Vk1uVmVHaTlYNThGQVQtQVlYdW1hOVRNWS1xYldqa0VfeEtMR1VQUVR3YS1JSXJmUlJnNzBZUWQ3S0g1V2Y2aEI4eTVGUmRDZFhDRldtaTd0NFNHbW96WTB4MGZTYWwzTmhxRHdsNWMwbGFzUnlnQ3YtblVsbF80OUhqOC1ZNDl3d0tQWXNpcC0xRHRWT3JMQTRXWjlCd9IBrwFBVV95cUxONUNSYmF6TEJZMkkxRnBCNHkxb1dFSW41S2YyYWVyelVBWmU4QnI3MjJzaDdDOFloa1ZNT204T1FJelZUbDRUSXNRNW9NR3c2a1lIYTI5MmVZX1d5eDVhVFN3bmJnalgyOU90QVhRYW5TbnVRRXpDUUdHNmJQZWUzNzNpUFJERGlZU1kwWHFYWUJXNFVjQjhBYXA2WEQ2eWRzZ2l0cmNVTE11RllHR3k0?oc=5) — See listing (score: 2)
+- [Legal Researcher Vacancy At Rajasthan High Court, Jodhpur - Live Law](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbW1OYm1TcGRyRXkyLU1pNHdZYlBRcjJxalNBcmhBaTlnTmZ6bFVkTEJzalplVVVjLXFEeVdwR3FsVmJCWTRGS1U0aHNReVpkTS05SFkxNy11eTBNTWVBYVJEY1V0OHFmbzlDc3ZkV09oVG5LRjAtc1cwZkxGX2NueENTQm9SSGJWSU10X0t6M01STzFvV25yM3Z1NXRiUEHSAaQBQVVfeXFMUHl5bkx3b2hqX3BreU5BemZRb1hibjJEYk9pcHlPLTNmcE9mS1hWS3JSdVRHYUdrbTBxQWZFQWNVTk5sbnoyMndpSmR1SDd2U2FLcENta1pncldWV2EybjBtTHU5U2NlOS03V3V4YVJCZDZvNHA4Rml1LTViOEhudzdaby1CYUZMTFVpeFBldUR4SUhVcGxIaGxCS0luRW85enZnNWY?oc=5) — See listing (score: 1)
+- [General Manager (Legal) Vacancy At National Highways Authority Of India (NHAI) - Live Law](https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmRZSmJoRmdRNl9TYnhVa2RVb2lpdm5TbjE4WFllZWg1ZThTeVd2aVEtRmJUSGhtMlA5ZG9MRTRpTDQyTkJ3UmQyX3pUZnJ2YXk1VHVGWW1LS05rR2VyV0U4YXMySDNITE1zTjVlYjFlVzc0UGpZY2xwRl9aQUtjaFBkdFlodXhydlZYTmcwZXJibHdTSHpieTBfaW5Ja1pjRGtOc0UxSTc1WHdhZXBtWjRaVmRsTWPSAbwBQVVfeXFMUGJFYk1xdEM4cG5LbGVmRkVjSlVOOE9LNzh2XzItOGVDV1B1QlFrM1hveU9KY2dwUnJsQnBJdFJOQlk1X211Q3RiVUlhVGxpRmZsRC12Q21XWm00bHJKZ0k4V3RKMVg3WDBuaWppVUpIdVdsZGNRSGJReDkzTm84NlA0YXV2WnpWQnphRVhmZ1Z4Y2k0MG9ZLUZPWkJtYzVsa1QyWDU0YS0zV0FENzhEcVhUUnh5ZmRhc3VYZWU?oc=5) — See listing (score: 1)
+- [Para Legal Volunteer Vacancy At District Legal Services Authority of West Karbi Anglong district, Hamren - Live Law](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVDRPNExJQTdyX281UTd4STM5ajBrQzZUSlFCZmJMOGRYRXJDcnBlTzFhNkJqbWJVZ0E0dnlReEYyZ3BOOFFtd1paem12YWExZWVtSW1TNXRONjlPZDR2UUpzZ1Z1cFV1QnhpOVRUSE81OC1zR2FTcWl0MGdyTFUzQldtbDV5WVFUSnJ5RXN2OWU5Z3pkeU9ILTNvdnpkY2RubmhFeXJEQWU0ckJVWEltLUFtUFBQSHRXdExRTW9YU1kzS3g4TEhiRkVGdGJHdjhITEhzMGIzWDI5dDJIZVHSAeMBQVVfeXFMT1REeUVLbUxWcDRtN2xFY3ZMMXFvQnVGeWI0Uk9USjJudUhoRkZGZFliTVZQWXdlUkU3NlFVN2ZUa0xlZDgycF8xSjZmcDEySi1keUZpdnZVd2lXdWlsQUNTLTZVOU5QbHNjVTdEXzRuM2VvcDlXSE5DcDN6RGJUZEZhQTlzNDh3cFJSNFlOVnAtRkhGSHVVeWlfYWtyel9JaUFhODEzdDd1a3l1TTdKc0pGcEhwMHFVZ2htQjdWWjZhWTJxMEotckdTMnZjblY2SkNIUTBrbTRuQmtKbjktYUdyS2M?oc=5) — See listing (score: 0)
+- [Call for Papers: International Conference on “Sea Lanes, Sanctions and Sovereignty” (Hybrid) at TNDALU, Chennai [27-29 Jan 2027]](https://www.scconline.com/blog/post/2026/12/02/tndalu-international-conference-sea-lanes-sanctions-sovereignty-january-2027/) — See listing (score: 0)
+- [S&R Associates represents broker in INR 35.49 billion sale of 10.16 million shares of Schaeffler India](https://www.scconline.com/blog/post/2026/12/02/sr-associates-schaeffler-india-share-sale/) — See listing (score: 0)
 
 </details>
