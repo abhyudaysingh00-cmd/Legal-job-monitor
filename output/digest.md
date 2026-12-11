@@ -1,78 +1,56 @@
-# Legal Job Digest — 2026-12-10
+# Legal Job Digest — 2026-12-11
 
-**8 relevant new listing(s) found.**
+<details><summary>⚠ 2 issue(s) this run — click to expand</summary>
 
-### [Internship Experience @ Fox & Mandal, New Delhi; Worked on Shareholders’ Agreements, Joint Ventures and M&A Research; Stipend of Rs. 6k](https://www.lawctopus.com/internship-experience-fox-mandal-new-delhi-worked-on-shareholders-agreements/)
-- **Company:** See listing
-- **Source:** Lawctopus
-- **Fit score:** 9/10
-- **Why:** Excellent fit focusing on M&A, Shareholders' Agreements, and Joint Ventures at a prominent tier firm.
+- **Firm: LawFoyer — Law Firm Internships:** career page fetch failed after retries
+- **Firm: LawFoyer — Law Firm Jobs:** career page fetch failed after retries
 
-### [Lawctopus’ 6-Months Legal and Contract Drafting Skills Accelerator with 1:1 Personal Coaching Sessions [January 1, 2027-June 30, 2027]: Register by December 16!](https://www.lawctopus.com/lawctopus-6-months-long-legal-and-contract-drafting-skills-accelerator/)
-- **Company:** See listing
-- **Source:** Lawctopus
-- **Fit score:** 8/10
-- **Why:** This contract drafting skills accelerator aligns well with the candidate's target practice area of commercial contract drafting.
+</details>
 
-### [Law/Legal](https://internshala.com/internship/detail/work-from-home-law-legal-internship-at-fx31-labs1796910008)
-- **Company:** Fx31 Labs
-- **Source:** Internshala (law)
-- **Fit score:** 6/10
-- **Why:** An in-house legal role at a tech company provides a good entry point for corporate/TMT experience.
+**3 relevant new listing(s) found.**
 
-### [Legal Research & Content Writing Internship at Startright4u, Noida [4 Posts; 2 Months; Stipend Rs. 5k]: Apply Now!](https://www.lawctopus.com/legal-research-content-writing-internship-at-startright4u-noida/)
+### [Internship Experience @ Tata Steel Legal Service, Jamshedpur, Jharkhand; Researched Labour Laws and Drafted Business Agreements; No Stipend](https://www.lawctopus.com/internship-experience-tata-steel-legal-service-jamshedpur/)
 - **Company:** See listing
 - **Source:** Lawctopus
 - **Fit score:** 6/10
-- **Why:** A relevant legal research internship that helps build corporate and contract-related exposure.
+- **Why:** Involves contract drafting and corporate/business agreements, though past/unpaid internship format is less ideal than full-time roles.
 
-### [Lawctopus’ 3-Month-Long Online Certificate Course on ‘AI for Legal Professionals’ [Feb 1, 2026-April 30, 2027]: Register by Dec 16! Build Your AI Super Junior](https://www.lawctopus.com/online-certificate-course-ai-for-legal-professionals/)
-- **Company:** See listing
-- **Source:** Lawctopus
-- **Fit score:** 6/10
-- **Why:** An online AI course relevant to legal tech and modern practice, though an educational program rather than a direct job or internship.
-
-### [Lawctopus’ 6-Month Online Course on ‘Mastering Legal Drafting for High-Paying Roles’ [January 1, 2027-June 30, 2027]: Register by December 16!](https://www.lawctopus.com/mastering-legal-drafting-high-paying-roles/)
-- **Company:** See listing
-- **Source:** Lawctopus
+### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-bangalore-at-pirgal-consulting-private-limited1796992992)
+- **Company:** Pirgal Consulting Private Limited
+- **Source:** Internshala (legal)
 - **Fit score:** 5/10
-- **Why:** An online drafting course could be useful for corporate transition, but it is an educational program rather than a job.
+- **Why:** General legal role at a consulting firm, though lack of detail makes corporate alignment uncertain.
 
-### [Team Leader Vacancy At KPMG India [Apply Now] - Live Law](https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUZQb2FHMExkMTluUDQzVlYxeGJ1V1FTdG52MEdvMEUydVd6M3lXb21ZZC1teS1NNXpLV1NRRFhyWmNPcDg0TE8xM1g0NWFJeWFhVTJoMTBENWR2cTRpdFRiWXI5cmxvM182di1Ydmt0Q3Jybml0WnZ6RVlPR09RM2tKYm40d9IBhgFBVV95cUxPTUZQb2FHMExkMTluUDQzVlYxeGJ1V1FTdG52MEdvMEUydVd6M3lXb21ZZC1teS1NNXpLV1NRRFhyWmNPcDg0TE8xM1g0NWFJeWFhVTJoMTBENWR2cTRpdFRiWXI5cmxvM182di1Ydmt0Q3Jybml0WnZ6RVlPR09RM2tKYm40dw?oc=5)
-- **Company:** See listing
-- **Source:** LiveLaw
+### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-bangalore-at-houseoftech-innovation-private-limited1796984183)
+- **Company:** HouseofTech Innovation Private Limited
+- **Source:** Internshala (legal-research)
 - **Fit score:** 5/10
-- **Why:** A corporate professional role at KPMG, but lacks specific details on experience level or practice area fit.
-
-### [Executive Vacancy At Deloitte Touche Tohmatsu India LLP - Live Law](https://news.google.com/rss/articles/CBMingFBVV95cUxQY2k0TGlsczBOOW9ISW5hc0dhRTgzdjZNZkJpMy10RzM4cEZpNzR5SVdxeVFSWHZFbURHNXZqYXhaaGxZZmZ2VndPVElFaldyai1VTmp3Y1A0d1Q1dVAzelpVZUZjeHNjYWYxZlNiX3VMRGtKaHRycGJfenNHbFBxMUVnMGpoQXZmSi04V0xyd21OUzkzamRORHNQZ1VWZ9IBowFBVV95cUxPUHZsamt1RUFhRmhzVTV1U2RsNWQwbnpXdGtHdG5ic3Nla1EzTHVOR2EtUmc2TzRDYnR5QXNUSDJ2UzVYTWJwNk5HOG1Qa19OdEpNdWJxazlkZVVaY1oyUUpEX1NqRVQxYzZVUTFfdkJlY0N3bmppTC1JWEdNV0ctOWIzUlVWTXNzdUhlYWowLVVYSGxzR29FNDFZd2NJNm9MNHg0?oc=5)
-- **Company:** See listing
-- **Source:** LiveLaw
-- **Fit score:** 5/10
-- **Why:** An executive role at Deloitte that could involve corporate or tax advisory, but lacks specific job description details.
+- **Why:** Legal/research role at a tech company, offering some potential exposure to commercial or tech law.
 
 
-<details><summary>21 lower-relevance listings (click to expand)</summary>
+<details><summary>22 lower-relevance listings (click to expand)</summary>
 
-- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-mumbai-at-chambers-of-adv-mohamed-nawaz-haindaday1796882618) — Chambers of Adv. Mohamed Nawaz Haindaday (score: 2)
-- [Administration](https://internshala.com/internship/detail/administration-internship-in-mumbai-at-the-smartmove2uk1796879324) — The SmartMove2UK (score: 0)
-- [Subject Matter Expert (Accounts & Finance)](https://internshala.com/internship/detail/subject-matter-expert-accounts-finance-internship-in-jaipur-at-requin-solutions-private-limited1794983116) — Requin Solutions Private Limited (score: 1)
-- [Finance Marketing](https://internshala.com/internship/detail/work-from-home-part-time-finance-marketing-internship-at-southern-capitals1796707423) — Southern Capitals (score: 0)
-- [AI Content Creation](https://internshala.com/internship/detail/ai-content-creation-internship-in-delhi-at-be-rolling-media1796631125) — Be Rolling Media (score: 0)
-- [Fulfilment](https://internshala.com/internship/detail/fulfilment-internship-in-bangalore-at-happtitude-labs-technologies-private-limited1796804052) — HAPPTITUDE LABS TECHNOLOGIES PRIVATE LIMITED (score: 0)
-- [Corporate Sales](https://internshala.com/internship/detail/corporate-sales-internship-in-bangalore-at-flying-stocks-technologies1796188460) — Flying Stocks Technologies (score: 0)
-- [NextGen Interior Design](https://internshala.com/internship/detail/nextgen-interior-design-internship-in-bangalore-at-umakula-engineers-builders-and-developers-private-limited1795431745) — Umakula Engineers Builders And Developers Private Limited (score: 0)
-- [Marketing](https://internshala.com/internship/detail/marketing-internship-in-multiple-locations-at-intellecap-advisory-services1796894849) — Intellecap Advisory Services (score: 2)
-- [Lt. Ajit Choudhury Memorial Moot Court Competition 2027 at Indian Institute of Legal Studies, Siliguri [Offline; March 19 – 21; Cash Prizes Worth ₹1.8 L]: Register by Feb 19](https://www.lawctopus.com/lt-ajit-choudhury-memorial-moot-court-competition-2027-by-indian-institute-of-legal-studies-siliguri/) — See listing (score: 0)
-- [Internship Experience @ Golden Sparrow Foundation (Online); Researched and Wrote Articles on Legal Issues; No Stipend {S}](https://www.lawctopus.com/internship-experience-golden-sparrow-foundation-online/) — See listing (score: 3)
-- [Internship Experience @ Central Bureau of Investigation, Lucknow; Analysed Case Files and Researched Legal Precedents; No Stipend](https://www.lawctopus.com/internship-experience-central-bureau-of-investigation-lucknow/) — See listing (score: 1)
-- [JOB POST: Legal Consultant – US Jurisdiction at CaseMine, Noida [WFH Option; 0–1 Year of Experience; CTC Upto ₹4–5 LPA]: Apply Now!](https://www.lawctopus.com/job-post-legal-consultant-us-jurisdiction-at-casemine-noida-2026/) — See listing (score: 2)
-- [JOB POST: Patent & Trademark Paralegal and Trademark Associate at P. S. Davar and Company [4–5 Years’ Experience]: Apply Now!](https://www.lawctopus.com/job-post-patent-trademark-paralegal-associate-ps-davar/) — See listing (score: 1)
-- [JOB POST: Corporate Lawyer at Dhwaj & Associates, Noida [Corporate & M&A; 4–7 Years’ PQE]: Apply Now!](https://www.lawctopus.com/job-post-corporate-lawyer-at-dhwaj-associates-noida-2026/) — See listing (score: 2)
-- ['Old Vacancy, Old Rule' Dictum Has Been Overruled: Supreme Court - Live Law](https://news.google.com/rss/articles/CBMirwFBVV95cUxOUG8ySE9LbEkzUE5GeDZJcWoyZHQyWDZWcUQ4MTNqczlJVkJpdWtKWFlyRjVQamY3SGNzX2VGVUh3Sll4aU5aQzQtWENlWXFJYlpsODdUMFA2MW1sY1ZkUUxWdzBLVm5FNTB2elhkcnFuSmVJX3JBWXNIZkNLSjhHQXdpN3F5eHlYbHlzNHVvampMU1pMd0VISlZXakQwTEVSeUtjTExGeTYyN1dYZ2dz0gG0AUFVX3lxTFBqSEFUek5MYkF3Q1ZwS3NuYkVNR3FUOW9Tc3lIeW4zRlhFaC1fVkZDTWhnTjE0UmJUSVlLWXpIRTdnVU5PZDJ1T3RUVy1SZHBLaUo1VXh0ZWFhVFdQcDBzeUJFeTBMNDQ0ZUk1LUhGLTZBSjNwSHNvLWxtM0tsYVFCR2E0UERkSjYzd2pGbS1kMnlqOU1SOW9QM0RobjhqOFlySmVlMlUwVjBCWk4teGxkRkVLRw?oc=5) — See listing (score: 0)
-- [Consultant Vacancy At Ernst & Young [Mumbai; Apply Now] - Live Law](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkp1eGNPMERCMzJKbmRCRUJXTmMxc2FNUTZmMTk4WUxaalhUTC12aHBER0F0UUI5bXhhRURTX2gtQkFlR3ppSkoyVFhQb0xwazk2LUpEdXluYk1RdjNnUlJZampNTWk4cDVPZTlocEpTWU9qRUF4alF3WjFsbG1IRHItb19uQW95WFHSAY8BQVVfeXFMTzV4TUhLVVZBbmdoRHNRZ0JTMGVWVG5rTG01UGVieGN6OHlKaUFwTDAyT1E3ZHZ3X3pGVUNCd1lxYlp1MWVCMWR4V1VhZ19HTm9mUFlIcW91XzIxdEhhSzVjc0RDaXFESVFEU2FBS1dvTVN2NkN2T3NMOTZSbW9lVjlOXzlyTGdpU3U3NGpzaXc?oc=5) — See listing (score: 4)
-- [Research Head Vacancy At Criminal Justice And Police Accountability Project (CPA Project) - Live Law](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUW44cURCWWhXMjdfWHVuMUVkd24xazZaa0xWU3lfdEplUEtDSTZPeldhRWMxZ0doUkk1QUItMFVKa0d1V2U2OEtneVRNZUJ1V0pWTlhjSmJnaEU2ZXJHQm00RUEteWNuT3NPMkJRZDRGVGZleUNpdVJfdUJQWG95M1ZieF9JMWRlMTMxc2g0bFdKQWNHcnBteERnSHN2UzU3NnplWHhxM0doc0dNa0xPNExsNDJZZEh5bHllMzI5aEpBNTJpZFp5U9IBzgFBVV95cUxPOUtTNW5jVy15SHRZMm9qWl9VNGlCUHNvM1U1WkREbjlobWdscDd5LXUzdUVHY2dxaVlIcUk4T0ZtM095bkJoTmsyUmJ5SGQ1VU1ORjlTOElPcFp5dEgyWU14RTR1YTNqRnlteG51TlhVc2tlVWZlTVRGcmF5TnhsQVk5bTNaQ2tCOGpGajIwTGhwRU5OLUJGMGtpQk1INTA2T2YyQmluU0JtcW8xYmlCMHdkQklFM0JPcVBuNlY0eE5GejRMcVVXWnZlRlc0UQ?oc=5) — See listing (score: 0)
-- [Associate Director Vacancy At Deloitte Touche Tohmatsu India LLP - Live Law](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNekpfQmludkR6cGRTU3RmUVd0TkFudXRXcHhLTmNHY3M0UXo3d01BSF9oVVlERHR3eGVCSlhfZGlnclQ1YXJtQzIwd1pEdUFFbTVhQVh2WVJ1LXhudURzeU9xVmFoTFlURmw5OG9sXzdOUk45bjNiLV9RRWZ4d1l2eE03RHZuc0tmSDRBVzVoVnJ1eEo0T3EwNl8tcW43R0ZMQWltQzV4UWZ1QdIBrwFBVV95cUxOUEsxX0JvQjI4eWhyX3VhQkNhOEJHY1ZER2xxSUZIQkZfNkpmRUtpZER5YW1RS2I5SnJBcE1BUldfN0VNTTR6OExoV2x4RnFvVzhtOURjYl81VmFCckRxYWJkajlKOGVGWnZ3SUR5T0ZoOWlabzhqQkZzNDhLX0EyY1pjbUoyU3djRWFhQzJMZnc3aUZ6dmZtbVFmQWlobGN3dDByUG01TlRfdGg2d0Fr?oc=5) — See listing (score: 1)
-- [Chief Manager And Deputy Manager Vacancy At National Small Industries Corporation Limited - Live Law](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRUNNVEludkh1ZTk4RlQ3WktPRnRsaFZsQkJyRVlxU2d2N3JuUlc1eUdLcmotd1VCbnhOU0FQN2ZudlQyUnFzbzg0dGtvRkJFQXRvZHd1cmlITHVoaVRRUUNxQ2ZBUHhRZUZ6bDVfVG1BTUpqQWNlVk5CWTlxRHF1NnNMQllQak1ZRENOcnd6aEdLaWFlbUFSeUY0RzlFTlBsWVJKTHBsa3o2SEJ4NlBWWWcwaU9leVBrZEF3aTUzRmlGLWxoeFBqakF4MNIB0AFBVV95cUxQR2N0TTQ0ZG1qMzQxQ0FCVVVpbE9heEN6ajNPYm1aNkdMZEc0XzNzamk3ZlR3andmZU1UcXpOcGlJcV9hOHItdTFSLXFLempieU5FWGE1VXhHMm5qR2p5Z2NMMHJXMjhNZnBCNWNGVEkyV0pzRlVJbkQ3cWpxdDJmcnMxdUl0X3N4Q1JmbUJfeFFFLUxueTdMMk1xM0VIZnBFN2lmVDVKb2RrN0h3SmlfNU5SUDZYaFRabkdoQmtsUGNqdlMtNU1kdWE3VHk2RUdh?oc=5) — See listing (score: 2)
-- [Joint Registrar, Assistant Registrar, And Court Officer Vacancy At Goods And Services Tax Appellate... - Live Law](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYmtoTG1wR2ZyQ19lZWRfSm9uUmkzcXVfNk9YdF9XdmJmeWZwMDFSdEh1Wnd0Y0w4NWgzc1NweWtpdXlzY0Ytbk0xQzQzQmthZXVybDgzaEJ5VU5qU0N4ZUdwbWlNMVBaUlJMaUQ3a2RrOVRXazk4VVVhOS0wVEx0dFg2UDQwNTV2aTVjdzBTR1Jzb2NBWVhOMzl5aENNQ1lPN0ZjMm5rWDZvZm9vOG45Y0dMZ2FBYnhKUzk1RGtyOXNYUWx4MVF6cXVXa29jV1ZHdVVkLUs2UzVmeG9fOHM2dEFld0lZZWpiaXfSAe8BQVVfeXFMT252ZG45RTVMNEdFZmlIcHduU2Yyek9EaF8wVGRSdzNOczZwR1NlT0VfN2V0a3JUOGxVdGFBTFZIS3luYnFiblRiV0ZBZFdyU0RKeVlTV09jdUJmV2RFaXUwTVgxWkdYZlpDTWdURGNzX0tpZUU4ZlJlemdjNEVQY3A3eTFydFNRRV9RZDdrQUQ3R2wwTHpVVTF4ejBtSDBrdVRGazlERGIyV0JXSDRuTmhTNUdKbFRkMXRlR3FfS3Y5TldDdElRNTBHek5OUFFlODRrM3pRQWNXWGtsNzhNdmdzckxjVG8xRnJOTmxlOUU?oc=5) — See listing (score: 1)
+- [Law/Legal](https://internshala.com/internship/detail/work-from-home-law-legal-internship-at-kridey-foundation1796965678) — Kridey Foundation (score: 4)
+- [Accounts Executive](https://internshala.com/internship/detail/accounts-executive-internship-in-mohali-at-paisso-technology-private-limited1795659337) — Paisso Technology Private Limited (score: 0)
+- [Law/Legal - Gujarati Proficiency Required](https://internshala.com/internship/detail/part-time-law-legal-gujarati-proficiency-required-internship-in-multiple-locations-at-green-world-buildcon-and-infra1796977122) — Green World Buildcon And Infra (score: 1)
+- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-goregaon-kh-at-tute-consult1796983426) — Tute Consult (score: 4)
+- [Talent Acquisition](https://internshala.com/internship/detail/talent-acquisition-internship-in-coimbatore-at-capgemini1796972343) — Capgemini (score: 0)
+- [AI Research](https://internshala.com/internship/detail/work-from-home-ai-research-internship-at-inamigos-foundation1796988746) — InAmigos Foundation (score: 0)
+- [Finance Equity Analyst](https://internshala.com/internship/detail/work-from-home-finance-equity-analyst-internship-at-edify-equity1796987492) — Edify Equity (score: 2)
+- [Front Office](https://internshala.com/internship/detail/front-office-internship-in-navi-mumbai-at-cloudnine-hospital1796984412) — Cloudnine Hospital (score: 0)
+- [Talent Acquisition](https://internshala.com/internship/detail/talent-acquisition-internship-in-pune-at-richs1796984231) — Rich's (score: 0)
+- [Business Ops Intern](https://internshala.com/internship/detail/business-ops-intern-internship-in-mumbai-at-unity-small-finance-bank-limited1796973224) — Unity Small Finance Bank Limited (score: 3)
+- [CfP: International Journal of Advanced Legal Research (IJALR) [Vol 7, Issue 2, ISSN: 2582-7340, Manupatra, Google Scholar, 23+ Databases, Hard Copy]: Submit by Dec 20](https://www.lawctopus.com/cfp-international-journal-of-advanced-legal-research/) — See listing (score: 2)
+- [CfP: Journal of Multi-Disciplinary Legal Research [Vol. 4, Issue 1] | MANUPATRA & Google Scholar Indexed | 15+ Databases | Free DOI | Submit by Dec 16](https://www.lawctopus.com/cfp-journal-of-multi-disciplinary-legal-research-vol-4-issue-1/) — See listing (score: 2)
+- [Internship Experience @ Mangalore Refinery and Petrochemicals Limited (MRPL), Mangalore; Researched Labour Laws, Arbitration and ADR; No Stipend](https://www.lawctopus.com/internship-experience-mangalore-refinery-and-petrochemicals-limite/) — See listing (score: 2)
+- [CfP: 3rd International Conference on Labour Laws, Decent Work and Sustainable Futures by CLSR, Bennett University [Hybrid; Apr 1 – 2; ISBN Publication]: Submit by Jan 30](https://www.lawctopus.com/cfp-3rd-international-conference-labour-laws-decent-work-and-sustainable-futures-by-clsr-bennett-university/) — See listing (score: 1)
+- [Internship Experience @ ASM Law Chambers, Jaipur, Rajasthan; Research Work, Limited Guidance and Interaction; No Stipend {S}](https://www.lawctopus.com/internship-experience-asm-law-chambers-jaipur/) — See listing (score: 2)
+- [Member (Judicial) Vacancy At Customs, Excise And Service Tax Appellate Tribunal - Live Law](https://news.google.com/rss/articles/CBMivwFBVV95cUxON0FQTUFkZ0p2endKbUZTN2ppemhPUEV5MjhrbWhvRzhZbXp0MlN6YjVDb3A1Zk1GYkdYako1SFZCR1hWN3o5T18yQVV4Wm5WakU1MUFIRVZQUVplbjdydDBVZS1yRnhDUFNEb2hxbm1LMHJxblpiQjZfaUVRWEt3SV9yVU1OUTZHNm5WU19hTjZOa0FqY3MwcFMxcmVybWtsUFFBT1Fyd200TGlFemRXTmlxTWJWZi1OU1NKZnMwSdIBvwFBVV95cUxON0FQTUFkZ0p2endKbUZTN2ppemhPUEV5MjhrbWhvRzhZbXp0MlN6YjVDb3A1Zk1GYkdYako1SFZCR1hWN3o5T18yQVV4Wm5WakU1MUFIRVZQUVplbjdydDBVZS1yRnhDUFNEb2hxbm1LMHJxblpiQjZfaUVRWEt3SV9yVU1OUTZHNm5WU19hTjZOa0FqY3MwcFMxcmVybWtsUFFBT1Fyd200TGlFemRXTmlxTWJWZi1OU1NKZnMwSQ?oc=5) — See listing (score: 0)
+- [Consultant (Legal) Vacancy At National Legal Services Authority, New Delhi - Live Law](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3JwTDhCcmxfV1F3M3NfQ2ZEVC0zUjZxeGxwb3NFZTJBSnUxakJEdnZtaEhjNXZLS1lFMUtCTVNEclZnX2RFUmNYNVdYVTlTcFFuc0NWaF9hRGpIQUNHT2lEekxHbi1QOFJZdmRqWXY1OHR2UFBIOTJ4bEw3d1FoUm4wSU5lcWZrQXR0NnRGOVFFenNnaEtTQmhHek0wMGRyUzV5NG1YQVk1WHp3NWJyaWhZd9IBuAFBVV95cUxNNGgzSF92QUZiRVI2VmRKMjZISGFfdXBoNlBrNGFueTBPdnM3U1ZuNDVvdlEtekxqOUtFSHhEMkVVR29KUUhROTZfSVRyMndnVHNMclp6Ump0YmJ0M0x4NXlRM29qZDd2eTNfNXJFekhsWE9uYThCV1dtVTNWdTZaRWF3LTlXLUZjal9oU0dZcHRiVzJEOVpsdTk4bEFENmxSUkRnVk1mRXpmNjUxYWNLTDJxci04TS1k?oc=5) — See listing (score: 3)
+- [Legal Researcher Vacancy At Rajasthan High Court, Jodhpur - Live Law](https://news.google.com/rss/articles/CBMinwFBVV95cUxOajRYMWxRMUp5b29TTEV1M3ZJMXQ0N0FCR0lZOWtaYngzQ05DMGUxaWVOdWEtRUQ3TUR5WkZhYWVpYy1YQUlzWkZDdFB3b2M1eWpvRlNYcUZ0M3dzbWJtQ3dmTlZwd3NkemlGeTdXRVkzVElLOElpVk1FRklLRThRZUd0TU5mck9wQ1BUb2lzWnM3enF2TTNtZVB6OFVjck3SAaQBQVVfeXFMT1g0cFpzY0J3c3JSNEtBYzNiR2NJNTViUkFsdTcxUExid2Y5Z25McXVzVlU3a0NvN1BqZTQydXBJejBXMkRWanZlOUtQb3EzMWZwdGRGdnRUU25oZGdNS3o5bm81cGNUSHZqVWFWeXV2Z2s2T21faWdaT0I4WGJpTlJ3VENIa3dCSEJrZk1RU3IxOXo4bUpxQWVuWVhNaFFhWkdTaHY?oc=5) — See listing (score: 1)
+- [Project Associate I (Media Relations & Communication) Vacancy At Indian Institute Of Technology,... - Live Law](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYXd4WVRyR1JmOE5lbDBFaEt1N2xuRGgxdnR1UU5ZcUVTdUJlUGdSYUttTjNyd2FIYVhjdm1BcGtXMlc5bXdJcEJBaDNRUkxGT1paTHZ0MGxDQ3hadHcyX3F5S1N1Rk5KZDQ1QXZTSmdRSUFSVHFzcll0eG1QNWpjSmlSRGx0LWQ4MHNxd2NyN2NnZjNLT2FHVzBVdEJUakhPOVpzYURsMUVOYm5PWlByam1lUTlrVktFR2dfc29vbjFOR0Rld1lrRFVudnVwUDVfMVFOLWVjc1JWOHE1LVHSAeMBQVVfeXFMT3RNX1B5OGh4VkFubW1Eb3htZk1ta0NqQUNZMjctaGVvMmYzbDVRTHlyanRyakMtUFBxeGxST1ZKYmRzUC10ZElCMnNKTkdmNmo1UVRjYlFtdzJGVzFCWmlEMHZJbGVBUEh3VnBzazB0QXkteGM2U0RBNS1lVy14X2U4VlQ3cG5GdE5OaEFvQlY5T2NuaHozeVRGUWFlSEk5a3JwUldOTFNaTk5BN0lfQU0tZUJaV2JhaWVScFRWLWNmS2oyNG9WQVdUMl9VZFhsWVBNRXB1dV9SbUJzTWxJTmJuT0k?oc=5) — See listing (score: 0)
+- [Additional Public Prosecutors And Public Prosecutor Vacancy At Shahdolpur District - Live Law](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2NaeV9uSU9BYVhQVkJDUC15RkxmcVlCeFFGd3lrSGEwSURZZWhreEtwUFMtMmRrYU10UERkRjZkRjZpR2RqRkpRSHNLUUJlY0lZTVFNWF9WMW9QZGdkVGdudzBKb0Y4aVE1R3ZsaUhUWnpBamI0VUpvYTNldVhjc2tXM3Q1bGw4MU9WUGg2OWFSUTdWb3p6V1ZTeWpxRmliZ0hCNDFLeTc3NTNnUnFkVksweE9ZdVZLcE5OX0lhdkxEQdIBxwFBVV95cUxPRUpxTFZrVXBtUUFxbjhpZUpQN1FWbWxwYnRTNnVHWnNDMmhpT3hWcy1YdnZIX0hlWUR0Z1RFRkhWVG5nSjVxTnlLWUFxc2tPb0tsajBFVi1lZ2IwdjFpV1JzQVA3eXI3TUg3QVZ1eElHSEVzd0dYQ252Zkk1V3RmMVhPeGZtZ3lCdmltTDVPSWpvS1JnYjVWSGY3WlB5X3FVUGs2QzVLdHQyZl9pRjRlNVJYSWtNMkQzV3g0OFJKbkg3T0tsUTd3?oc=5) — See listing (score: 0)
+- [HNLU Organises International Symposium On MSME Credit Access, Secured Transactions And UNCITRAL Model... - Live Law](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZHZidVJMTThLUlFMSHRyVEpHUm5WaVRfcFk2aTFVWnZIWWt3c29vbnhwblIwZGpqVGhmRlJRVFJvSHZfR1dWWmQwX3IyZ3FyTnVnaGNMYjBWZ0t3TDc0TFpJdHFmWDJqc1l1UHdwa09xQXRuQ1N4dlItaVgwanVCNm1HQnNJNk9QSmZiREplVmFIYjF3aXI0Z3B4SWNmcV8xWXk1V0dnWnhNc2xvdld4SmQ1aExDdGduRk9SSHM5YUlpWFdLendUaS1fOXN5NDlxSnpfQnF5N0pWUlg3OHpXbzRqVkfSAeoBQVVfeXFMTjhacDBkYXFaVWhxdzhlOHdxRzZsZXI3bmcyNF84WW9pN3FURWNkaU5odElXR0J6ZG9oMWJYYktCZXM1dENieEpQcVEwX3NsbzFIaTFKRWFubFF3RzF3bktNVGZINW1UMk8taER3ei02TGxES0REWmFfbFczYk45MDd4X3RVM0dvXzUxTFJRbmsyTEJ1UlVxR3p5Nk9XOWpLV1FBelpucGpKUXVXb1VCcE0xek1PclVPZWxfQVJLWXNocV83NGlFU3AxaU9aYVVlY2FpOUdZYWJnQ3NsMHhfTlpJb1ZTYXlMTTNR?oc=5) — See listing (score: 1)
+- [The Story of Dr Navanethem ‘Navi’ Pillay: A Champion of International Legal Order and Nobel Peace Prize Laureate](https://www.scconline.com/blog/post/2026/12/11/navi-pillay-nobel-peace-prize-2026/) — See listing (score: 0)
 
 </details>
