@@ -1,4 +1,4 @@
-# Legal Job Digest — 2026-12-12
+# Legal Job Digest — 2026-12-14
 
 <details><summary>⚠ 2 issue(s) this run — click to expand</summary>
 
@@ -7,53 +7,81 @@
 
 </details>
 
-**2 relevant new listing(s) found.**
+**7 relevant new listing(s) found.**
 
-### [Internship Program Vacancy At Digital India Bhashini Division (DIBD) - Live Law](https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0Y0M25pV0Zla1RtbDJMVmp5dVRpVTJuQWNuT2pXVkEwWWVPNEtxb3BRdlFMR2t1QUNxa3k4Y3dQSlBRM2tXcDVJODF1d1NtRzR5N1FrY0hMTE5KTFFTU0RRTXNFZFZHWE1tYng1Q182a2UwcXdZNGdLRjE5WFBDQUZ1VXFLTWZrQnJXWDlxSzBaWTZEUjBNM2hlbl9ZaWRQRzV4bE5RMG9uSUxUNlFKeVVR0gGyAUFVX3lxTE9fRjQzbmlXRmVrVG1sMkxWanl1VGlVMm5BY25PaldWQTBZZU80S3FvcFF2UUxHa3VBQ3FreThjd1BKUFEza1dwNUk4MXV3U21HNHk3UWtjSExMTkpMUVNTRFFNc0VkVkdYTW1ieDVDXzZrZTBxd1k0Z0tGMTlYUENBRnVVcUtNZmtCcldYOXFLMFpZNkRSME0zaGVuX1lpZFBHNXhsTlEwb25JTFQ2UUp5VVE?oc=5)
+### [Counsel Vacancy At Citi Bank India - Live Law](https://news.google.com/rss/articles/CBMiggFBVV95cUxQeFVTVG9DOVR1c0JmSlhxREFoNnRCMHdHTjY5VDFGVWdwYTZXckVTMUgzek9CbW1ldHlNd0tHMjNXTjd5OVIxdUpsWGoxcXNLemxEcWJLeWpjd2hWZHhabl9KQnlFeUtyVmJoTkdvdGF2bnNsUTh6NW1WYVNxUmpVM2p30gGHAUFVX3lxTFA2aEcyLUZxNGN1b201UU4zZTR4WGhGaEdPa0ZTVE1ISTlZYUFmX0hRMjRxRU41LTE3SEVBS1FXQWxocG5sZ2FMZC1hY2R5MGp5eHhkdjZTc0R1Y2tkSlF2Z1BvSVRuNnBKancwVVRldmkzSmx3dHB6TDhQWi0wdm9WMHdvMkRWaw?oc=5)
 - **Company:** See listing
 - **Source:** LiveLaw
+- **Fit score:** 8/10
+- **Why:** In-house counsel vacancy at a major bank represents an excellent corporate legal career opportunity matching target practice areas.
+
+### [Paid Legal Internship Opportunity at Digital India BHASHINI Division, MeitY, Noida [1 Vacancy; 2–3 Months; Stipend of Rs. 20k/Month]: Apply by Dec 15!](https://www.lawctopus.com/digital-india-bhashini-legal-internship-2026/)
+- **Company:** See listing
+- **Source:** Lawctopus
+- **Fit score:** 7/10
+- **Why:** Paid legal internship at MeitY offers great exposure to technology, policy, and digital law matching candidate's TMT interest.
+
+### [Internship Opportunity at Bentham Legal, Hyderabad [2 Months; In-Person; ₹10k/Month; PPO Opportunity; 2 Positions]: Apply Now!](https://www.lawctopus.com/internship-opportunity-at-bentham-legal-hyderabad/)
+- **Company:** See listing
+- **Source:** Lawctopus
 - **Fit score:** 6/10
-- **Why:** Government digital initiative internship touching on technology/TMT legal aspects, suitable for experience building.
+- **Why:** In-person legal internship with a PPO opportunity, though relocation to Hyderabad is required.
 
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-jaipur-at-sandeep-purohit1797058737)
-- **Company:** Sandeep Purohit
-- **Source:** Internshala (legal-research)
+### [JOB POST: Associates and Senior Associates at Anirudh Associates, Bengaluru [4 Vacancies; Salary up to ₹7.5 Lakh]: Apply Now!](https://www.lawctopus.com/job-post-associates-and-senior-associates-at-anirudh-associates-bengaluru/)
+- **Company:** See listing
+- **Source:** Lawctopus
 - **Fit score:** 5/10
-- **Why:** General law/legal role which could involve research or drafting, fitting the entry-level profile.
+- **Why:** Associate level law firm position, though located in Bengaluru requiring relocation rather than remote/hybrid in Lucknow.
+
+### [Internship Opportunity at Adv. Omkar Pardeshi & Associates [Remote; Jan 1 – Mar 31, 2027; Certificate; LOR]: Apply by Dec 30](https://www.lawctopus.com/remote-internship-opportunity-at-adv-omkar-pardeshi-associates/)
+- **Company:** See listing
+- **Source:** Lawctopus
+- **Fit score:** 5/10
+- **Why:** Remote internship opportunity providing flexibility, though practice areas are unspecified.
+
+### [JOB POST: Associate – Corporate Practice at Supreme Law Partners, Mumbai [2–3 Years’ PQE]: Apply Now!](https://www.lawctopus.com/job-post-associate-corporate-practice-at-supreme-law-partners-mumbai/)
+- **Company:** See listing
+- **Source:** Lawctopus
+- **Fit score:** 5/10
+- **Why:** Corporate practice associate role aligns with target areas, but requires 2-3 years PQE and offline location in Mumbai.
+
+### [Senior Legal Associate Vacancy At Dr Surat Singh & Partners LLP [Apply Now] - Live Law](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHkxeWpLaURNM2hqT3FMcnFZcFRybkZXZ0NvSE81RW5JVlVHUkVJdWJ5YjFjN1Fza1kxcW1tSzRxWExGU3QxaWZNZU54Vmp0SERKOW5oRHA1eml0clhBb3FITUdKWVA1UXRqRzZfekMtV1poY3pocVUzNVZPRk1zZkZJeVNTVXdYZjd1a0FJaFZGNXNfZ0l1dW1Ub2FRYWpMbjRjUzd30gGrAUFVX3lxTE5KTU96ZXF1V2ZRQVRYRmVTY1p3clBDSlpheXFIQXYta2ZQanlDREJKU3pCYTRULVRRMUVKMFdUN1g3dHE5T1hNUTAxaUxOY1BZWlV4bGdfWG1ubFQzUEJ6cmRFbmZXamp1Ym5kV1lXeElJNF8zM05say1neUw5ZjBVZXd3ZHdoLTFNZEo3UEt5X0cycTF5QjFrbFRZWkQwY2R2a1FRcTlTemd5WQ?oc=5)
+- **Company:** See listing
+- **Source:** LiveLaw
+- **Fit score:** 5/10
+- **Why:** Firm role involving legal practice, though 'Senior Associate' title implies higher PQE than the candidate's 1 year.
 
 
-<details><summary>31 lower-relevance listings (click to expand)</summary>
+<details><summary>29 lower-relevance listings (click to expand)</summary>
 
-- [Accounts](https://internshala.com/internship/detail/accounts-internship-in-mumbai-at-medius-technologies-private-limited1797057518) — Medius Technologies Private Limited (score: 0)
-- [Operations](https://internshala.com/internship/detail/operations-internship-in-multiple-locations-at-medius-technologies-private-limited1797054783) — Medius Technologies Private Limited (score: 0)
-- [Inside Sales](https://internshala.com/internship/detail/inside-sales-internship-in-multiple-locations-at-medius-technologies-private-limited1797057336) — Medius Technologies Private Limited (score: 0)
-- [Animation](https://internshala.com/internship/detail/animation-internship-in-multiple-locations-at-medius-technologies-private-limited1797056361) — Medius Technologies Private Limited (score: 0)
-- [Facebook Marketing](https://internshala.com/internship/detail/facebook-marketing-internship-in-multiple-locations-at-medius-technologies-private-limited1797055056) — Medius Technologies Private Limited (score: 0)
-- [Online Marketing](https://internshala.com/internship/detail/online-marketing-internship-in-multiple-locations-at-medius-technologies-private-limited1797057399) — Medius Technologies Private Limited (score: 0)
-- [Media & Public Relations (PR)](https://internshala.com/internship/detail/media-public-relations-pr-internship-in-multiple-locations-at-medius-technologies-private-limited1797054613) — Medius Technologies Private Limited (score: 0)
-- [Data Entry](https://internshala.com/internship/detail/data-entry-internship-in-multiple-locations-at-medius-technologies-private-limited1797054632) — Medius Technologies Private Limited (score: 0)
-- [Creative Writing](https://internshala.com/internship/detail/creative-writing-internship-in-multiple-locations-at-medius-technologies-private-limited1797056478) — Medius Technologies Private Limited (score: 0)
-- [YouTube Ads Specialist](https://internshala.com/internship/detail/youtube-ads-specialist-internship-in-multiple-locations-at-medius-technologies-private-limited1797056324) — Medius Technologies Private Limited (score: 0)
-- [Inbound Process](https://internshala.com/internship/detail/inbound-process-internship-in-mumbai-at-medius-technologies-private-limited1797055382) — Medius Technologies Private Limited (score: 0)
-- [Loan Collection](https://internshala.com/internship/detail/loan-collection-internship-in-mumbai-at-medius-technologies-private-limited1797055702) — Medius Technologies Private Limited (score: 0)
-- [Client Servicing](https://internshala.com/internship/detail/client-servicing-internship-in-multiple-locations-at-medius-technologies-private-limited1797057778) — Medius Technologies Private Limited (score: 1)
-- [Data Entry](https://internshala.com/internship/detail/data-entry-internship-in-noida-at-aerial-telecom-solutions-private-limited1797043947) — Aerial Telecom Solutions Private Limited (score: 0)
-- [Internship Experience @ Chambers of Advocate Syed Adil Husain, Tis Hazari Court, Delhi; Prepared Case Briefs and Observed MCD Tribunal Proceedings; No Stipend](https://www.lawctopus.com/internship-experience-chambers-of-advocate-syed-adil-husain-tis-hazari-court-delhi-prepared-case-briefs-and-observed-mcd-tribunal-proceedings-no-stipend/) — See listing (score: 1)
-- [Legal Internship Opportunity for The First Brief by Bharat Collective Foundation [2027 Intake; 750 Positions; Delhi and Allahabad]: Apply Now!](https://www.lawctopus.com/legal-internship-opportunity-at-bharat-collective-foundation-2027/) — See listing (score: 2)
-- [2nd National Essay Competition by Empoweress [Cash Prizes of Rs. 7.5k; 4-Week Remote Research Internship; Publication on Empoweress Blog]: Submit by Dec 24!](https://www.lawctopus.com/2nd-national-essay-competition-by-empoweress-submit-by-dec-24/) — See listing (score: 4)
-- [JOB POST: Associate – Dispute Resolution at Triumvir Law, New Delhi [2–4 PQE]: Apply Now!](https://www.lawctopus.com/job-post-associate-dispute-resolution-at-triumvir-law-delhi-2026/) — See listing (score: 2)
-- [JOB POST: Civil & Commercial Litigation Associate at Peritum Partners, Chennai [3–4 PQE; Offline]: Apply Now!](https://www.lawctopus.com/job-post-civil-commercial-litigation-associate-at-peritum-partners-chennai/) — See listing (score: 1)
-- [JOB POST: Lawyer (Secondment) at Ikigai Law, Gurgaon/Bangalore [7+ PQE; 6 Months; Hybrid]: Apply Now!](https://www.lawctopus.com/job-post-lawyer-at-ikigai-law-gurgaon-bangalore-hybrid-2026/) — See listing (score: 2)
-- [Internship Opportunity at the Office of Adv. Arvind Bhati, Greater Noida [3 Months; Stipend of Rs. 5k]: Apply Now!](https://www.lawctopus.com/internship-opportunity-at-the-office-of-adv-arvind-bhati-greater-noida/) — See listing (score: 1)
-- [Internship Experience @ Sr. Adv. Gurpreet Singh, Punjab & Haryana High Court, Chandigarh; Conducted Legal Research and Assisted with Diverse Legal Matters; No Stipend](https://www.lawctopus.com/internship-experience-sr-adv-gurpreet-singh-punjab-haryana-hc-chandigarh/) — See listing (score: 1)
-- [Internship Experience @ Chambers of VBS Negi, Sr. Adv. High Court of Uttarakhand, Nainital](https://www.lawctopus.com/internship-exp-chambers-of-vbs-negi-sr-adv-high-court-of-uttarakhand-nainital/) — See listing (score: 1)
-- [JOB POST: Associate – Litigation at Law Offices of India, New Delhi [2–3 Years’ Experience]: Apply Now!](https://www.lawctopus.com/job-post-associate-litigation-at-law-offices-of-india-delhi-2026/) — See listing (score: 2)
-- [JOB POST: Social Media & Public Relations Associate at Radhey Krishna Legal Aid Foundation, New Delhi [Full-Time; On-Site]: Apply by Jan 10](https://www.lawctopus.com/job-post-social-media-public-relations-associate-at-rklaf/) — See listing (score: 0)
-- [CfP: International Conference on Artificial Intelligence, Education & Gender Equality (ICAIEGE) 2027 by CGSI [Jan 24; Online]: Submit by Dec 24](https://www.lawctopus.com/cfp-international-conference-on-artificial-intelligence-education-gender-equality-icaiege-2027/) — See listing (score: 0)
-- [Assistant Legal Adviser Vacancy At Directorate Of Enforcement - Live Law](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWQ1dE1UUExNd1g3d3V4VDhsOUJzTmdQd0p1dXlLMnZlMXhyeWxVZUZDWHhXODA1NzhlZERlLVY0RmItb2NyQjM4bEdhcWFLblBldVdpckpfT3RPZ3ZQVjNhWnZ3ZjIyajhDOEVpTHdvdTJtcVRMTk8xOWJZdFhLMldnVWZSYzZ3U3VENW80dEhwWFFDaEZQRnlTbzlaWG8zZDY4V0l4ZjE3U1nSAasBQVVfeXFMTjFkNXRNVFBMTXdYN3d1eFQ4bDlCc05nUHdKdXV5SzJ2ZTF4cnlsVWVGQ1h4VzgwNTc4ZWREZS1WNEZiLW9jckIzOGxHYXFhS25QZXVXaXJKX090T2d2UFYzYVp2d2YyMmo4QzhFaUx3b3UybXFUTE5PMTliWXRYSzJXZ1VmUmM2d1N1RDVvNHRIcFhRQ2hGUEZ5U285WlhvM2Q2OFdJeGYxN1NZ?oc=5) — See listing (score: 2)
-- [Senior Legal Associate Vacancy At Dr Surat Singh & Partners LLP [Apply Now] - Live Law](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHkxeWpLaURNM2hqT3FMcnFZcFRybkZXZ0NvSE81RW5JVlVHUkVJdWJ5YjFjN1Fza1kxcW1tSzRxWExGU3QxaWZNZU54Vmp0SERKOW5oRHA1eml0clhBb3FITUdKWVA1UXRqRzZfekMtV1poY3pocVUzNVZPRk1zZkZJeVNTVXdYZjd1a0FJaFZGNXNfZ0l1dW1Ub2FRYWpMbjRjUzd3?oc=5) — See listing (score: 3)
-- [Member (Law) Vacancy At Madhya Pradesh Electricity Regulatory Commission - Live Law](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRXBiX3dfVTNWeFJIUlpVRENVci14Z1hleGdIVEdYM3ltSmpHM2xVMVlFb093MWJWWUV2YzU3NmJmdE53Y0NxVHFCVEZrczVVWm1HN1Z1Mzh5RV9KczZoZ2xpSjdMWUhJeEo2OFh6QnhvbnU0RGhqR3NTUXc5akJrOS1CbXFlbkVfTWZhZWVTdUhnR1RIZmJTYmJSQS1sOE91R2lCZVZES3JNUjlZTzhYUFBB0gG3AUFVX3lxTFB6UmZGQmdmZ1A4T1lRdTFHUGRyNUI0aExPblVPTWk0OUJBdkpfcHloWEtyRkFkcUMxak5maW16WTdBV2NHX0N6aTF6WXNoazNIMmZXUkQ3X2ZwWEZZMUlpVS1vTndYLVJaZWVSbG9qQTczWDNjWUxzYzJ2eElweWlmUUZYaWJ1a2xSTzNiYndfR0RoOXhZbVRjbUlsdlhoS1lOZGt4Y1ViVVZkd29HTHVLSmY3ckd5Yw?oc=5) — See listing (score: 2)
-- [Support Person Vacancy At District Child Protection Unit, Gaya - Live Law](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSGd2LVBDV29pc1NVaG1HMTExc0hYcXZvNmtxUjFsLVNiQ04xYXR6NGZ0SUNQSW85d0I2Q1JvR2o4TlN4ZmpXdUNTUnZXU0RtSmlDN0txczhnS3hXbkdyTk5zS0R0cnJwTmMyYnRReHZhNDZ4M25jV0hJR3RFUDhFRUFfXzVON24wZjlmWW1GNmg3N3NIYjlKdTQwR21TaE5aWmlfclZ30gGrAUFVX3lxTE1hZzF3bDdHd3c3Y09xUzEtamZXOFRwVWFNVFJtekg1WDRBRW9aczU4N19xYVl5MTFmUkRGdHkzR2dyei1IZUh3c0ZWUXh5UkQyNDZ3WGF4dWNtc1RncnhRX2dkNnRYY0VmMVpwLU9mMUFzUFNoeFk4MFVoUTA0RXV4WUZUUFVudHZzTlpsTDBtRVNLVFRINk5YX2Uyd2NxTnpyWmZ0cUlITDNMaw?oc=5) — See listing (score: 0)
-- [Additional Public Prosecutor And Special Public Prosecutor Vacancy At District Magistrate's Office,... - Live Law](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWldJZTM1dkxuUEMzSmlRT25uV2RENkh6T3o5T3pjX254LUZIZXBZQ0pFcm9NNXVtQXBLc3RlencxdEpHSTZOQmFfX0VPWHhaSnhyczMzbDRkUGM3VzJnY29fUVBGMzkxZVhSUGVCc0JOU1lsWUcxLURpcTJVelJyZm1qQTN1cExxZFpHLUhuV1NHdnh4UXBncUx2RExQR1VHWGZoUGVCcWZiWjdnWDBvQTNBbTN6ZG1JeExDYmN6dlQ2SUphcnRHa1FEaHY4OURYZDdPLTJlcE9uRUhwdW1tTTJLQ1lpcmRx0gHuAUFVX3lxTE5JQnhpS0pHVUIzajlsN3V3aU1iOTJyUnVVcFplLUFNZ3lwbmhpR1RIZHRIVE5pTlI5OWZZY1JYeGp0dGc1ak9oWVlReFQ4TW5pa2ZIdG5tN21BZFEzVENUNDc0Y3B6VGRqNDVCdjJka203UzdYQ0VGcEJQLTI2LWNYaV9mUi1HZFd6Z001dFRRUkU0ZVVKdDhCbmtzc0R4eWM4cVJLOThjNlpLVGRPa3lVTDhJWTBKZGU4VU9UTU5FSl9oYUhlMWs1ZWVZZ3labmRlRm01ekI1LU4wZ0RGT3lzT0V0Nk1rZXpkbThNUHc?oc=5) — See listing (score: 1)
+- [Corporate Sales](https://internshala.com/internship/detail/corporate-sales-internship-in-multiple-locations-at-medius-technologies-private-limited1797057216) — Medius Technologies Private Limited (score: 0)
+- [General Management](https://internshala.com/internship/detail/general-management-internship-in-mumbai-at-sansui-coastal-liners1796300005) — Sansui Coastal Liners (score: 2)
+- [Research In Law](https://internshala.com/internship/detail/work-from-home-research-in-law-internship-at-international-institute-of-sdgs-public-policy-research1797166908) — International Institute Of SDGs & Public Policy Research (score: 4)
+- [Effectiveness Of Fast-Track Courts In Reducing Case Pendency In India](https://internshala.com/internship/detail/work-from-home-effectiveness-of-fast-track-courts-in-reducing-case-pendency-in-india-internship-at-international-institute-of-sdgs-public-policy-research1797167932) — International Institute Of SDGs & Public Policy Research (score: 1)
+- [Analysis Of Cybercrime Laws And Rising Digital Fraud In India](https://internshala.com/internship/detail/work-from-home-analysis-of-cybercrime-laws-and-rising-digital-fraud-in-india-internship-at-international-institute-of-sdgs-public-policy-research1797167707) — International Institute Of SDGs & Public Policy Research (score: 3)
+- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-pitampura-at-youth-empowerment-foundation1797158747) — Youth Empowerment Foundation (score: 3)
+- [UGC Content Creator & Actor](https://internshala.com/internship/detail/ugc-content-creator-actor-internship-in-bangalore-at-brand-scale-up-inc1796906489) — Brand Scale-Up Inc (score: 0)
+- [Photography](https://internshala.com/internship/detail/photography-internship-in-kolkata-at-ethical-den1795803609) — Ethical Den (score: 0)
+- [Store Fashion Consultant](https://internshala.com/internship/detail/store-fashion-consultant-internship-in-bangalore-at-anam-fashion-private-limited1797226771) — Anam Fashion Private Limited (score: 0)
+- [Campaign Executive](https://internshala.com/internship/detail/campaign-executive-internship-in-multiple-locations-at-creatorcult-media-private-limited1796885580) — CREATORCULT MEDIA PRIVATE LIMITED (score: 0)
+- [Wealth Management](https://internshala.com/internship/detail/wealth-management-internship-in-multiple-locations-at-bajaj-capital-limited1797251409) — Bajaj Capital Limited (score: 1)
+- [Field Sales](https://internshala.com/internship/detail/field-sales-internship-in-indore-at-muthoot-finance-limited1797242937) — MUTHOOT FINANCE LIMITED (score: 0)
+- [Field Sales](https://internshala.com/internship/detail/field-sales-internship-in-multiple-locations-at-channelplay1797089516) — Channelplay (score: 0)
+- [Revenue Ops](https://internshala.com/internship/detail/revenue-ops-internship-in-mumbai-at-the-fern-hotels-resorts1797213240) — The Fern Hotels & Resorts (score: 0)
+- [JOB POST: Executive – Design & Creative (Practice Development) at Argus Partners, Mumbai/Delhi [0 – 2 PQE: Offline]: Apply Now!](https://www.lawctopus.com/job-post-executive-design-creative-at-argus-partners-mumbai-delhi/) — See listing (score: 2)
+- [Judicial Internship Programme at Allahabad High Court, Prayagraj & Lucknow [Offline; 4 Weeks; Unpaid]: Apply Now!](https://www.lawctopus.com/allahabad-high-court-judicial-internship-2026-27/) — See listing (score: 1)
+- [CfP: 3rd GAJE-NLUO Mediation and Negotiation Conclave 2027 [Hybrid; Feb 6 – 7; Publication Opportunity]: Submit by Dec 15!](https://www.lawctopus.com/gaje-nluo-mediation-negotiation-conclave-2027/) — See listing (score: 2)
+- [CfP: National Conference on AI-Driven Finance, Data Governance & Financial Accountability at RGNUL, Patiala [Offline; March 25 – 26; Publication Opportunity]: Submit by Dec 29!](https://www.lawctopus.com/rgnul-ai-finance-data-governance-conference-2027/) — See listing (score: 2)
+- [Legal Internship Opportunity at Universal Postal Union (UPU), Switzerland [6 Months; Jan 2027]: Apply by Jan 1!](https://www.lawctopus.com/universal-postal-union-legal-internship-2027/) — See listing (score: 1)
+- [Paid Legal Internships at Green Climate Fund, South Korea [3 Teams; 6 Months; Stipend of Rs. 1.48 L/Month]: Apply by Jan 3!](https://www.lawctopus.com/green-climate-fund-legal-internships-2027/) — See listing (score: 1)
+- [JOB POST: Junior Associate at Chambers of Ashim Shridhar, South Delhi [6 Months – 1 Year PQE; Civil & Commercial Litigation]: Apply Now!](https://www.lawctopus.com/job-post-junior-associate-at-chambers-of-ashim-shridhar-south-delhi/) — See listing (score: 3)
+- [JOB POST: Legal Associate (Litigation) at Studio Nilima, Guwahati [1 Vacancy; Salary of ₹45k/Month; 3–5 Years’ Experience]: Apply by Dec 30](https://www.lawctopus.com/job-post-legal-associate-litigation-at-studio-nilima-guwahati/) — See listing (score: 1)
+- [Lawctopus’ 2 Day Webinar on ‘Referencing and Legal Drafting’ [Dec 19 – 20, 7 – 9 PM]: Register Now](https://www.lawctopus.com/lawctopus-webinar-referencing-and-legal-drafting-2026/) — See listing (score: 2)
+- [FSSAI Internship Programme 2027 [Jan – Mar; 2 – 6 Months; Stipend of ₹10k]: Apply by Dec 23](https://www.lawctopus.com/fssai-internship-programme-2027/) — See listing (score: 4)
+- [Deputy Legal Adviser Vacancy At National Commission For Homoeopathy - Live Law](https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1JiLUxWdFJnTUVoWXVVZ0g3MW5OT3hNYjJtbjVocnF4d0dmUkM5SGhuaWlGNHhNd0UwZTljZUhUUHc0TlAza2xWVHp3LWpLa1EzZnJleUNxeDNfQ2lqbFczNkdxYXlCalhLc01CQ0hrQjZFNUZmYnkyOU9yenNKTGJBeHdHMnNjT0hMSDZxQlpzWHF6ZmhUVXoycFNFQTZaR1d2akNOOTNaakphdGfSAbMBQVVfeXFMT2NmU3g1RnBVenREWEx3V0JCTGg5aWpvN1lCc2ZvV2g3UzI3QXByYTlPTVFpZGtJSzJoaTlvUkt5SlJUMlpPV09PRFpLMXZmcVhidTRzemdfQUF5RXhyeGJNZ1k3bC1ldzZjZGVkTTNVbU9SRktIbXFvajZJOWcybGdhblBYcW1na3AxTmNoaF9RY3h1RDllUzB2QkNnNm91V2x5Q0JkU1FsZnlpb3pRRjdxSFE?oc=5) — See listing (score: 2)
+- [Additional Chief Manager Vacancy At Hindustan Urvarak And Rasayan Limited - Live Law](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcTUtbzhNeXhCSzltaUdqMi1VQktvcC1oSllVeERWel9GdDZRNVpNaGJSdU9XN3I1QzZoLUE2WU5ZS05hTmw0NzcyUDVDSFVya1BTME1mYklsbWRfRXlZQ0lWSHh2TmdZclF0T1pTM3ptTGt4SVlDVVoyYjhlSHVNTlFoZlRnRmhJVEpmR2xoZHdNcmtXWEg4Rnl3a1ZzS2pvZU1JYk9wdnNxZ3JuZXdZTWc1VlhvZ9IBuwFBVV95cUxOWi12amtWYm9RRkRsRjlyM25XTWRndS1oX0MwU0c0ejV0T3hNa2JsM2l2ZFNsZHlldFgyS0h0dXlBVjVXNngxMTE5QUlXc3ZWRWtaZTZ1Q2NDLVNFZlBlVGJBS3M1VnE4cWF6dG8xNzM1Z3o1a2xaMThzNnVTYmp5aEk3TUVvRm9lNjRYMkhkVWJ1djktVXlaa3BaR1JMbkowNnJZMmVkMjR4cFByd3NjTjkwaGpZSXEzX3Zn?oc=5) — See listing (score: 1)
+- [Professor (Law), Associate Professor (Law / Management / Insurance Studies), And Assistant Professor (Law ... - Live Law](https://news.google.com/rss/articles/CBMiowJBVV95cUxQOXpYWk5sSEVrTElGTEJfa1ZWWWlHeDdrQ2xGY1F6WG9JU2UxQWJjRklIQWd4TDJXbFdJVVlvV3owSFBITF94dTB6bEN2RTliMm10MnpOSzVJZE1IbUxWU2FaMUJHZ2RHcnFiWDZibTRDOEthNkNOYjQ5MGFDVlRWeVBubG5ZTXNUbTkxdTNwN1IyTG5ZajdKRDNva0Jub25EY29PWkl4WURZV0xyZ0ltdDUwU1o2eDAzMFR0Q3U5OVZkVmZFakR6d2U3V0V5NWs2LUJ5LXlScUNLa1pyWUo4dFNIenNGOUVNRV9PU1RCUWNhX2VXUzVFRm95S3pPYVZmSnJaek5tdWh5R1QwQXZpVFpSRnR1U1VXM2djSHU3WVlBZEXSAagCQVVfeXFMUGRVUFRJS0tMVTRMVWc3VE45TmVWalB3NUFUMk1iYXA1ZXR0TXZvZm5BS2w3WmpaTjljWl9nbDBIUUhaVFJfbW9aZUx6ZmRkRXlmcXdVWFFVeE50VTdaV3ZJbUlxLVhXQ3ZLRGJVLTlBYmlTLXpxR3pBVTBDcTQ5aDM0aWR4cnRpTzVYUG0zeVlLa3Y3QUpwRVBQMnduTG15UkhMVXRSTm9Nb3M3d3IwQXNGcW55bXhJRXVvV0g4d2VuM2RFVi1FUjdJMC1HNnludEFWTGxUb3lab2xGUl85NGtmN2tTY3dhQ244SHQyZGZCQkVoRTEzTnpLUVV2Q3RQOEtJR1M4dklzUk9nLU1WaGZuX01pdFBGWFVyczMtXy1WOE8yUEZGYU4?oc=5) — See listing (score: 1)
+- [Ad-hoc Additional District Judges Vacancy At Various Districts Of Orissa - Live Law](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXgxem5DeHpSM09BclBrN0F3Tk1VQWxPaXl2ekc4c0NGXzQ2cXRYSFI1aGhkbVM2U3dLcVdkLTZtMVpYUWJhTVl3UFpyMDUtVHNBeEhHX083YTBvVmt3bzI1WWtYV2VBakpWMVZfbXR2andPdlItem9nZkJqTVpTcURmbUdrMVFQWUxLLWVpQlFHcVBhRTREMW91MWJjMUtiR0FucXpqZU5iZHpRNHdLZmE5cFfSAboBQVVfeXFMT3N1Q0xDNmYwUXUtQ2FxLTZrbm1MS0d4c2xDSGMzamhfSERGYlhqSVJCYm5iSWRHNTFReHN0Z0VGLXVpN0l3NFNJWHo3LTF4MjBUampfbzhQWktsamhyTjJ6eEJ1X095UHdxOTljR0F5Ul95c21RWm02aVROTWMtZllwaG9LZFQ3cHZUbE9qbG11cGVYS01nbndpWEZ2VEN2RGJMOVk0RW1PU0IxOTg2czZrQXZIa0xoQVlB?oc=5) — See listing (score: 0)
+- [Case Worker And Para Legal Personnel/ Lawyer Vacancy At One Stop Centre (OSC-SAKHI), Imphal East District - Live Law](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYWoxUXAxY2FuSkdCNm0yN1pWYmNsWjFHNUtydEhuM1BXU2hMcEk4LUg5dldOcml6THpyaURtT3QzNlhLR3ZpcnVpNW9kTHlic0JxOFlnSF9ETG9zODZVRWw5elNzcDdvZ3daZFBFZkY5cnpsXzFHQmZmRHJvVEJTNVhaeGJQTGJxeHNsQVNtVDZKZnhnbzhrRUhoak54by02MUc5SnJjRWxjSEVKY0h3ejVJNjI2Vjg3emxIZUtHOU1iQVZENWpRLVl2cWMtRHNQX18xcHp1Rk8zR0nSAeABQVVfeXFMT0lILXdxMHVTd1h2U2lEbHNoa0tCbWJkM2YxZGFsN2x2QTVyLUlLWnp6cjFZNFNDbkdreWh2VWUyb1pXejFFS1gzR2FSQ0tXdERvWEhaWm9LNnZhbGREbDNqc1ZhNV9DUnBkaHpQTXdXS1JEQ1hEU1pUVXVNR0pxYjU1ZEFZRndoSURLSnJjcndCdnN2ekxySlA3bW5ITWpBcUZyb2ZUNnREa1BGeUdsN0h0dkotQzZZQnRBQ3pFUlNPWWg4QzF5VXdVR216VHJRWFhkV20xZF9sVjRkLV93T2Y?oc=5) — See listing (score: 1)
 
 </details>
