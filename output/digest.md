@@ -1,4 +1,4 @@
-# Legal Job Digest — 2026-12-16
+# Legal Job Digest — 2026-12-17
 
 <details><summary>⚠ 2 issue(s) this run — click to expand</summary>
 
@@ -7,73 +7,45 @@
 
 </details>
 
-**7 relevant new listing(s) found.**
+**2 relevant new listing(s) found.**
 
-### [Legal Internship at Ample Technologies Pvt. Ltd. [Paid; Remote; In-House Legal Team]: Apply Now!](https://www.lawctopus.com/ample-technologies-legal-internship-remote/)
+### [JOB POST: Lawyer at C. B. Jain & Associates, Mumbai [0 – 1 PQE; Offline]: Apply Now!](https://www.lawctopus.com/job-post-lawyer-at-c-b-jain-associates-cbj-mumbai-2027/)
 - **Company:** See listing
 - **Source:** Lawctopus
-- **Fit score:** 9/10
-- **Why:** Paid, remote in-house legal internship perfectly fits the candidate's profile and remote preference.
-
-### [Assistant Manager (Corporate Legal) Vacancy At Tata Communications Limited - Live Law](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0M1SHY5UnVOSElSaEJfT2w3LW1lQ0d2U1FmV0hVS3A0aUVHaWRmaHFHYmN0aXhzcEJwaW1CUGJUSTJpaTNMYWFvNFlFaC1NcmVuWWdsZXczeE9tLVdSbVlRWTRHMF9VVWc4a0k3d0l5WmYtVjFfRU8xMURudnVyY2x4N1o0WDlvTXRvTVNlMnZwWlVHbldYU1ZlQnlPaGpuemhFcmZSTkFzVG8yMi1GcXdXZk3SAboBQVVfeXFMUHRSZkhYXzlnZXJYRTRZMTBTSllMN01Wd3FuZk9ZM3Nhcm9ITkFDcW4tU2I5MUxDdU8yOXlhNGR4dE1MQ0dBMV80bTEzdU5NU2I1YzFSQi1EclNzX1M5eFVnb3pwOEZvV2UxSFNfZS15S0R5SXV2elRfQUFnZ1NGb3VEVTJjQmN4eHhCSDFZTXBBSmhyVC12Tjc4ajdCeXp1Q2JXTEpTNjE2RE5yNXZhRWlET3V5SWZPdGFn?oc=5)
-- **Company:** See listing
-- **Source:** LiveLaw
-- **Fit score:** 9/10
-- **Why:** Corporate legal assistant manager role at a major firm matches target practice area and entry PQE level.
-
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-mumbai-at-sine-iit-bombay1797398187)
-- **Company:** SINE, IIT Bombay
-- **Source:** Internshala (corporate-law)
-- **Fit score:** 8/10
-- **Why:** Good match for corporate/startup legal exposure at a premier incubator (SINE IIT Bombay), fitting the transition from litigation to corporate/legaltech.
-
-### [Assistant Manager (Data Privacy) Vacancy At Deloitte Touche Tohmatsu India LLP - Live Law](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVE5pWUxxS2E2SFRnM0lKdEowa1Fadl9ScTFrbGtRd2dUcHZubjhaOTNaS0tVMWpDOFJ0Y2VJRzI5SFhveWRDUXNmcEhicm45V3BmdUJUb01oMnlXN3BUMzlFZGU0eDRuRXRqdks3YnBMTUhTTlRHN1BKN2ZGa21VUUU2VUhybUdybFJmN3BLRFpCc1F4eWFLUWlCQWZvRk96VEFkdjB1dFFVVEUxamc3RVcxTmZqQlF6YVHSAb8BQVVfeXFMUHFwRWo5M2lpZlkzT3dIb3p4UUF6V1k5azB1S2FIWXpGVFBlY2Q1WFJwcXBSSEJHaDZKQURxWFA0RlFzUEM2X1ZEeEZKaDFvV3ZKeWlEVGx3S3FCcTk0Znd6Ym1wNThYWXNIZ2kwU2F4Qmg4QmpsM3RxZzRhVkdJcjRjVGdLa2NlWm5KZVBaajJ4ZFBCNnd5eVR6ZG0zTG1mY2FubWc1VVNTRG9DOVZESmJGWnZYazNkVWtkdkM1aGc?oc=5)
-- **Company:** See listing
-- **Source:** LiveLaw
-- **Fit score:** 8/10
-- **Why:** Data privacy role at Deloitte aligns well with corporate and TMT legal interests.
-
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-gurgaon-at-omax-autos-limited1797394508)
-- **Company:** OMAX AUTOS LIMITED
-- **Source:** Internshala (legal-research)
-- **Fit score:** 7/10
-- **Why:** In-house legal role at an auto company providing corporate law and contract exposure, though location logistics aren't specified.
-
-### [Lawctopus’ 6-Months Legal and Contract Drafting Skills Accelerator with 1:1 Personal Coaching Sessions [January 1, 2027-June 30, 2027]: Register by December 21!](https://www.lawctopus.com/lawctopus-6-months-long-legal-and-contract-drafting-skills-accelerator/)
-- **Company:** See listing
-- **Source:** Lawctopus
-- **Fit score:** 7/10
-- **Why:** Contract drafting accelerator matches the candidate's transition goal into corporate and contract law.
-
-### [ASP Advocates is looking to hire Senior Associates and Associates in Delhi](https://www.barandbench.com/legal-jobs/asp-advocates-is-looking-to-hire-senior-associates-and-associates-in-delhi)
-- **Company:** See listing
-- **Source:** Bar and Bench
 - **Fit score:** 5/10
-- **Why:** Law firm associate roles in Delhi, though likely requires physical presence and more PQE for senior positions.
+- **Why:** Matches the 0-1 PQE bracket and entry-level requirement, though offline in Mumbai and exact practice areas are unspecified.
+
+### [JOB POST: Associate at ASB Law Chambers, Delhi [0 – 1 PQE; Offline]: Apply Now](https://www.lawctopus.com/job-post-associate-at-asb-law-chambers-new-delhi-2027/)
+- **Company:** See listing
+- **Source:** Lawctopus
+- **Fit score:** 5/10
+- **Why:** Matches the 0-1 PQE level and interest in law chambers, but is offline in Delhi and chambers often lean towards litigation rather than core corporate.
 
 
-<details><summary>21 lower-relevance listings (click to expand)</summary>
+<details><summary>23 lower-relevance listings (click to expand)</summary>
 
-- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-multiple-locations-at-center-for-international-promotion-of-sports-arts-cipsa1797397515) — Center For International Promotion Of Sports & Arts (CIPSA) (score: 4)
-- [Accounts (Female)](https://internshala.com/internship/detail/accounts-female-internship-in-madanapalle-at-highway-delite1797168085) — Highway Delite (score: 0)
-- [Founder’s Office & Business Strategy](https://internshala.com/internship/detail/founders-office-business-strategy-internship-in-mumbai-at-arin-consultancy-private-limited1796990818) — Arin Consultancy Private Limited (score: 2)
-- [AI Research](https://internshala.com/internship/detail/work-from-home-ai-research-internship-at-inamigos-foundation1797423696) — InAmigos Foundation (score: 0)
-- [Sales](https://internshala.com/internship/detail/sales-internship-in-gurgaon-at-bajaj-capital-limited1797391020) — Bajaj Capital Limited (score: 0)
-- [CfP: 8th CLRS Int’l Conference on Contemporary Issues in Law, Governance and Society [Online; Jan 24; Scopus-Indexed Publication Opportunity]: Submit Abstracts by Dec 27](https://www.lawctopus.com/cfp-8th-clrs-intl-conference-on-contemporary-issues-in-law-governance-and-society/) — See listing (score: 3)
-- [1st Crimen & Culpa Moot Court Competition 2027 by WritOnline, Advocate Gauri Kaushik & CLSSBE [Online; Feb 13-14; Cash Prizes of Rs. 5k, Internships & Certificates]: Register by Feb 1](https://www.lawctopus.com/1st-crimen-culpa-moot-court-competition-2027-by-writonline/) — See listing (score: 1)
-- [Lawctopus’ Online Winter Training Program [Jan 5 – Feb 5; Top Performer Gets Internship at LLS]: EARLY BIRD OFFER TILL Dec 20!](https://www.lawctopus.com/lawctopus-online-winter-training-program-2027/) — See listing (score: 4)
-- [2 Month Long Online Certificate Course on Legal Research and Writing by LLS [Jan 1-Feb 28]: Register by Dec 20; Start Writing Publishable Papers](https://www.lawctopus.com/online-course-legal-research-writing/) — See listing (score: 3)
-- [JOB POST: Assistant Manager (Corporate Legal) at Tata Communications Limited, Mumbai [4 – 7 Years’ Experience]: Apply Now!](https://www.lawctopus.com/job-post-assistant-manager-at-tata-communications/) — See listing (score: 3)
-- [Lawctopus’ 6-Month Online Course on ‘Mastering Legal Drafting for High-Paying Roles’ [January 1, 2027-June 30, 2027]: Register by December 21!](https://www.lawctopus.com/mastering-legal-drafting-high-paying-roles/) — See listing (score: 4)
-- [JOB POST: Judicial Member at Central Administrative Tribunal (CAT) [4 Posts]: Apply by Dec 20!](https://www.lawctopus.com/job-post-judicial-member-at-central-administrative-tribunal/) — See listing (score: 0)
-- [Call for Papers: Indian Journal of International Economic Law (IJIEL) by NLSIU, Bengaluru [Vol. 18(1); No Fee; Peer-Reviewed]: Submit by Feb 1!](https://www.lawctopus.com/call-for-papers-ijiel-nlsiu-bengaluru-2027/) — See listing (score: 2)
-- [CfP: Conference on Silence and International Law 2027 at University of Cologne, Germany [Sep 30 – Oct 1; Cash Award of Rs. 74k]: Submit by Feb 1!](https://www.lawctopus.com/call-for-papers-silence-international-law-conference-germany-2027/) — See listing (score: 1)
-- [CfP: Workshop on General Principles of Law, Beijing, China [May 31; Publication Opportunity]: Submit by Feb 1!](https://www.lawctopus.com/call-for-papers-workshop-general-principles-of-law-beijing-china-2027/) — See listing (score: 1)
-- [Lawctopus’ Online Certificate Course on ‘Criminal Litigation & Drafting’, Law Firm Legal Skills Project Included [Jan 1-Feb 28]: Register by Dec 21!](https://www.lawctopus.com/criminal-drafting-course/) — See listing (score: 2)
-- [Legal Internship Opportunity at Permanent Court of Arbitration (PCA), Vienna, Austria [July – Sept 2027; Self-Funded]: Apply by March 1](https://www.lawctopus.com/pca-vienna-legal-internship-austria-2027/) — See listing (score: 2)
-- [WBNUJS team wins India rounds of 31st Stetson International Environmental Moot Court Competition; NLU Jodhpur Runners-Up](https://www.barandbench.com/Law-School/moot-courts/wbnujs-team-wins-india-rounds-of-31st-stetson-international-environmental-moot-court-competition-nlu-jodhpur-runners-up) — See listing (score: 0)
-- [Vice Chancellor Vacancy At Jammu & Kashmir National Law University - Live Law](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcUhwVmp2TGNMd1lPSTZiSmdoWk0yUlBvZF9iWGplTUZvdFgzX2kyOEFUdExub0NkRllIMTJWMHFJU0pidGQyS0JlUkRGNXZjbVBKY0VaY043Mm05RkV6ZEhEUXo3bk4xQ1dxV3VrZmpvSWhZLXhBYmxrV0M0TXdmN0tNVXhrVmI1bm9idGN1RUpseVVFcUNRdXN3R1ctdHh5QTV3b3VZTFY0UdIBrwFBVV95cUxQRi1nN002ZXZpWXZENGdiVVMtaFhJUVVzYXJ6ODZaZEYtUUh3d1dBMkx4QWlrMGE2M1M3RjVRV2kxaDZORktXcnV5RThlbzJ6Y3FyWlNURnJvWm1pWjc0NEx6WFdsN0JUdDhFLVVZbEg1QWhFaEpNNDNGc1hWUUloeklFOWdLcWVQTlVxR0Vla211Ujg1WWpxUFBHX0lJQ2dtaDhzdU4xaE1ZRVU1cGVV?oc=5) — See listing (score: 0)
-- [Judicial Member Vacancy At Central Administrative Tribunal - Live Law](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbWdDUXB4NzBuRWJiNmh4LTYzOHBXaTFqRktFSHNwbEJXeUxnVllTcDRNWUtpVmpEQ3R3TmpZdDRPMDBFcGlrcGhkQVVzdDVPd3NHbnFDS1VhSTA0enkwVnYzLU9fcnloUlh6LVpfVXI1cmJyT0lmVFE3anBURXo5bmR5MW1CeHg4RUFPY2VQZnRNYzQtdXI3dnFLazR0Q3Y4OEHSAacBQVVfeXFMUG4zU0k0TXR5THhQYURpQVoweWN3V0tPeDJoSU1PaG9fOURWc1VpQTM4R3ZiUDk0S1lyWHpUME5KZ3J1QmJTUzVFbVFJTlh5YVdKcnVoQmpCT2IxWDFqR3F2ZjhRSk8ySmZiSENFUFdhMXFPXzBTbzd2Z1FJUUdnTEp3UllKSVNoOTlKSEdiUVNSNng2S2JqOXNFQ0t2WE1rRVhLdFNsbTQ?oc=5) — See listing (score: 0)
-- [S&R Associates advises selling shareholders on ₹9.75 billion IPO and pre-IPO secondary sale of Milestone Gears Limited](https://www.scconline.com/blog/post/2026/12/16/sr-associates-advises-selling-shareholders-milestone-gears-ipo/) — See listing (score: 0)
+- [Legal Associate](https://internshala.com/internship/detail/work-from-home-part-time-legal-associate-internship-at-facile-quick-settlement-llp1797491041) — Facile Quick Settlement LLP (score: 4)
+- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-jaipur-at-kadm-associates1797457795) — KADM & ASSOCIATES (score: 3)
+- [Email Marketing](https://internshala.com/internship/detail/email-marketing-internship-in-multiple-locations-at-banter-marketo1797482341) — Banter Marketo (score: 0)
+- [Fundraising](https://internshala.com/internship/detail/work-from-home-part-time-fundraising-internship-at-she-can-foundation1797495116) — She Can Foundation (score: 0)
+- [Sales and Marketing](https://internshala.com/internship/detail/sales-and-marketing-internship-in-multiple-locations-at-banter-marketo1797424283) — Banter Marketo (score: 0)
+- [Marketing](https://internshala.com/internship/detail/marketing-internship-in-ahmedabad-at-eris-lifesciences-limited1797495254) — Eris Lifesciences Limited (score: 0)
+- [Trainee Reporter](https://internshala.com/internship/detail/trainee-reporter-internship-in-delhi-at-all-india-institute-of-local-self-government1797485363) — All India Institute of Local Self-Government (score: 1)
+- [Jewelry Consultant](https://internshala.com/internship/detail/part-time-jewelry-consultant-internship-in-bangalore-at-caratlane-trading-private-limited1797438800) — CaratLane Trading Private Limited (score: 0)
+- [CfP: International Journal of Legal Science and Innovation [Vol 8] | Manupatra, Google Scholar | 30+ Databases, 47 Libraries (Harvard, King’s, Berkeley) | CROSSREF DOI | IF 6.285: Submit by Dec 23](https://www.lawctopus.com/cfp-international-journal-of-legal-science-and-innovation-vol-8/) — See listing (score: 4)
+- [Internship Experience @ Punjab State Human Rights Commission, Chandigarh; Worked on Complaint Classification, Poster Drives, and Legal Research; No Stipend {S}](https://www.lawctopus.com/internship-experience-punjab-state-human-rights-commission-chandigarh-sector-34/) — See listing (score: 2)
+- [Internship Opportunity at Amay Bajaj & Co., Indore [On-site; Jan – Feb 2027; 4 – 6 Weeks; Stipend Subject to Excellent Work]: Apply by Dec 31](https://www.lawctopus.com/internship-opportunity-at-amay-bajaj-co-indore/) — See listing (score: 4)
+- [Internship Opportunity at Office of Adv. Ashwini Upadhyay, Supreme Court & Delhi High Court [1 Month; Jan 2027; 6 Days/Week]: Apply by Dec 18](https://www.lawctopus.com/internship-opportunity-at-office-of-adv-ashwini-upadhyay-supreme-court-delhi-high-court/) — See listing (score: 2)
+- [Internship Experience @ Outofcourt.in (Online); Researched Alternative Dispute Resolution and Mediation; No Stipend {S}](https://www.lawctopus.com/internship-experience-outofcourt-in-online-researched-alternative-dispute-resolution-and-mediation-no-stipend-s/) — See listing (score: 3)
+- [Internship Experience @ S.A. Khan Associate, Lucknow; Attended Court Hearings; No Stipend {S}](https://www.lawctopus.com/internship-experience-s-a-khan-associate-lucknow-attended-court-hearings-no-stipend-s/) — See listing (score: 1)
+- [JOB POST: Associates at Law Chambers of Abhishek Dwivedi, Lucknow [2 Positions; Offline]: Apply Now!](https://www.lawctopus.com/job-post-associates-at-law-chambers-of-abhishek-dwivedi-lucknow-2026/) — See listing (score: 4)
+- [JOB POST: Lawyers at Gadi & Associates, Delhi [2 – 3 Positions; 4 – 7 PQE; Offline]: Apply Now!](https://www.lawctopus.com/job-post-lawyers-at-gadi-associates-new-delhi-2026/) — See listing (score: 2)
+- [Summer Legal Internship 2027 at Partners in Justice International (PJI) [Remote; 10 Weeks; Unpaid]: Apply Now!](https://www.lawctopus.com/pji-summer-legal-internship-2027/) — See listing (score: 3)
+- [INTERNATIONAL SEMINAR ON “ARTIFICIAL INTELLIGENCE FOR INCLUSIVE GROWTH: TRANSFORMING LAW, MANAGEMENT, COMMERCE AND SOCIETY” | Organized by Geeta Institute of Law (GIL), Panipat, Delhi NCR, India | Submit Abstract by 15th October 2026](https://lawfoyer.in/international-seminar-on-artificial-intelligence-for-inclusive-growth-transforming-law-management-commerce-and-society-organized-by-geeta-institute-of-law-gil-panipat-delhi/) — See listing (score: 1)
+- [Project Assistant Vacancy At Indian Institute Of Technology, Kanpur - Live Law](https://news.google.com/rss/articles/CBMirAFBVV95cUxOamt0aHd5ZVNkS2dDNTQ2aFdYMHRFZG9XdW54MnZveEs4TTFFRFBoakx1WlI3ZS1WMWNCOEloeG1DTGppeEZmend0MFNWaVVyZ2xuSWVEZ296dldzSkJVZUh6dG1GSEt1WWF6RkNSX0tWclc0Qk1pcjhNdnB3cnpKODNqQ2luQjNXcFJTSEd3QlpxYm56RU9ra1JFUnBFVS1iX0NsaVZpZnBSeWVr0gGyAUFVX3lxTE1EM1dMTGxQR3NGNjZQWmdDUzF5RllSRnJIWWZXYV9icTMyLThPbk1kcnVxSzhDTFVDSWx2UGdDeXVJMW56Z0VhSW1UY19ISVdQam5aNnlsMXpfZWtWTmMyTS14TE1mcDZrWUlvQm5KbVdHTmhYUkx6OThIaG54TW8wUFh6R3JmV0FZN3E4cTF2Zm9vanVldVphRXVZUkpCbVBLVFZoS3FTcmE3ekN1anNJRUE?oc=5) — See listing (score: 1)
+- [Additional Director General, Joint Director General, And Deputy Director General Vacancy At Competition... - Live Law](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOR1dicnVXX0VpQnhQYWlJa1ZlRmtWeFo5b1d6LWdVTnlXZlpOS3hvVko3cjJBeHQ0elJyYkN6TFVkeFNid1BtVTk1dGpsamRZOXRJc2RFMEhxUUt0bkVNbEtfcnZGM054Z3ZabUNIU05GdlhYUHNnSXFPNUVEWmdjZTJ4X0pSQ0pjeU5OX0dvMkU5dkhheldRUTU0Q3JyNTFKRXZwRE5UbzVsM3RiSnFHbGpJcXprSmh3TlB4N1ZXU1JFYWJ2dllFVnNwZXNrNGdIbjM1Z0NSY216NF9jYVFEZ1BhV29Ncmpkc0lLRmI1VXlidHFmN2fSAfsBQVVfeXFMTk80UjhqMXhsNDV0VS1ncXgzMDdub1hiZXk1VEg2MFhQZ3NPRUpHYlJQc0w3cDZiTWJueW93WFNyUVZXZHNiTHprRmJYSUxKdERfOG5sVDVPeGxFQ2wta0w3cFJseTRibl9icGRCd2pySUY3aGFKMGtWUnh6ZExuTnFaN2UzT3BBYmJhS05YU3VZaVNLQkI3ZEMwY25MMlhpY2NGbGg1RFRKcUpNUkk0dm84Tm1ybDNwNERNUlJ1aDY1MDRjdmdUV01Ebm9GLUVxVk9yNkpGazBXdDUwQjIzZC03eGl4eU9WZ1U1dWdnMmM0VkVNdVlaLUFBaDA?oc=5) — See listing (score: 1)
+- [Legal Cum Probation Officer Vacancy At District Child Protection Unit, Sakti, Chhattisgarh - Live Law](https://news.google.com/rss/articles/CBMiygFBVV95cUxOajc0X0sxSlBMWEFlMDJhUXpzand1a1VnT0lMSGJNVEhRVlhJQzdQM1A1VGNDRVk4U3RCaEFud2hNeVdieWYxVktZSUVrcExwU3lPMlgzTzl5UUJqVVE3LWRmNGV3RHNrQU9TdVFGN3R6WW1CcWljOWk3aEc4MGxFY2xGeW9FT1BfSlNnOWJHSFc4R3d3eE12UFhLalg3VXY2OHVPQkNMUnBIVFVYWTRzTHlNQkd5OVdRVlVHTU9uWkRVVjd1eWo0QnZR0gHPAUFVX3lxTE9WVGpWWjlhaFFoeHBsWmpDaWh1aTMzTDlkUUp0WkRpVE80QUI0Y2JQXzRDTm1SVlRuaXAyWkg1MWpfemxlN0VqRklZTlM1ekl2VlF0UkxXT2p3b2cxVkRfLTJVRzYwa2ZKLUtvWGNhT1c5VmRYMlltYnRRbXd4S1g0U3Roc1hnOHpuY0pHQ1BXRlhHS1hZZTRqVVd3Z2lpeldXUXZRYl9GTjlIem52WWN5VzBLdmMyZVM3S3k0QjBXd3hjbVduTEc1d0pkY1FOSQ?oc=5) — See listing (score: 2)
+- [Social Welfare Member Vacancy At Juvenile Justice Board, Kallakurichi District - Live Law](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOTNCQ2VkR0t2Y1FtMmdIU29sTnFNdlBWakhJZmE5VFZOMU9XaWM4NlctNVlBc09IRktySUdZQ3lXWlFRTEtUaTVqS1RWRWpZd3ZzRmR3bEg5OEN6LUxCcDRVS0pTNmxpX3UycUlxVndLR0Vxal85X0hleFpLSGc3b20wQjV5bjgwUVlqWmhIV2p4emZvOUpwNlltZ0hiX0EzVEUzSGRZYXdfX1JYLUNPZ0tEdTZLdU1UZmx30gHAAUFVX3lxTE04dlJ6Tl9kUzNwYk1LNXE4Wmpmc2s4Qndxa3lMSF94S3hmZ3NyN1lULW1Mc3F3TXVtbTJsd2ZRTWhlQ1g2SUo0ZnlhS045UkJIWmpBZ2szbGxGRnZqbXVZMkpkZW5XWGt3MzVROFFINUN3RTRvX2t6Q1Nnc3o4Q042UDJXS3p6R1g2VHRJWnlQa2V5dDVweUk5WjNjN0hFeHFHTERnZGx5TkFIXzE5ZEVvM2V6Nng4Wm42N28yQVR5Mg?oc=5) — See listing (score: 1)
+- [S&R Associates represents book running lead managers in ₹11.13 billion IPO of Integris Medtech Limited](https://www.scconline.com/blog/post/2026/12/17/sr-associates-represents-book-running-lead-managers-integris-medtech-ipo/) — See listing (score: 1)
 
 </details>
