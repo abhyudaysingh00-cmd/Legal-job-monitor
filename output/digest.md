@@ -1,4 +1,4 @@
-# Legal Job Digest — 2026-12-18
+# Legal Job Digest — 2026-12-19
 
 <details><summary>⚠ 2 issue(s) this run — click to expand</summary>
 
@@ -7,53 +7,40 @@
 
 </details>
 
-**4 relevant new listing(s) found.**
+**2 relevant new listing(s) found.**
 
-### [Internship Opportunity at Ample Technologies Pvt. Ltd. [Paid; Remote]: Apply Now!](https://www.lawctopus.com/internship-opportunity-at-ample-technologies-pvt-ltd-remote/)
-- **Company:** See listing
-- **Source:** Lawctopus
-- **Fit score:** 7/10
-- **Why:** Paid remote internship at a tech company, aligning well with corporate/tech interest and remote preference.
-
-### [JOB POST: Legal Associates at Chambers of Sanyat Lodha and Sanjana Saddy, New Delhi [2 Vacancies; 0–3 Years’ PQE]: Apply Now!](https://www.lawctopus.com/legal-associates-chambers-sanyat-lodha-sanjana-saddy-delhi/)
-- **Company:** See listing
-- **Source:** Lawctopus
-- **Fit score:** 6/10
-- **Why:** Fits the 0-3 years PQE bracket, though it is a litigation/dispute chamber rather than corporate law.
-
-### [Company Secretary (CS)](https://internshala.com/internship/detail/company-secretary-cs-internship-in-bangalore-at-moengage1797504310)
-- **Company:** MoEngage
-- **Source:** Internshala (corporate-law)
-- **Fit score:** 5/10
-- **Why:** Company Secretary role usually requires ICSI qualification, which is not mentioned in the candidate profile.
-
-### [Paid IPR Internship Opportunity at Bhartiya IP Solutions [Remote; 1 Month; Stipend of ₹5k]: Apply Now!](https://www.lawctopus.com/bhartiya-ip-solutions-paid-ipr-internship-remote-2027/)
+### [Legal Research Internship-Jan 2027 by Vintage Legal [Virtual; Unpaid]: Apply by Dec 30!](https://www.lawctopus.com/legal-research-internship-jan-2027-by-vintage-legal/)
 - **Company:** See listing
 - **Source:** Lawctopus
 - **Fit score:** 5/10
-- **Why:** Remote IP internship with a small stipend, moderately relevant for tech/IP interests.
+- **Why:** Virtual legal research internship which fits the remote preference, though practice area is unspecified.
+
+### [JOB POST: Associate & Senior Associate at SVS Attorneys, New Delhi [PQE 1 – 3 Years; Salary up to ₹40k-45k]: Apply Now](https://www.lawctopus.com/job-post-associate-senior-associate-at-svs-attorneys-new-delhi/)
+- **Company:** See listing
+- **Source:** Lawctopus
+- **Fit score:** 5/10
+- **Why:** Matches the 1-3 years PQE bracket, though firm focus is not explicitly stated as corporate/transactional.
 
 
-<details><summary>19 lower-relevance listings (click to expand)</summary>
+<details><summary>18 lower-relevance listings (click to expand)</summary>
 
-- [Law/Legal](https://internshala.com/internship/detail/work-from-home-law-legal-internship-at-prime-auxiliary-services1797501534) — Prime Auxiliary Services (score: 4)
-- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-pune-at-padcare-labs1797510692) — PadCare Labs (score: 4)
-- [Content Creator](https://internshala.com/internship/detail/content-creator-internship-in-bhilai-at-globussoft-technologies1797575697) — Globussoft Technologies (score: 0)
-- [Performance Marketing](https://internshala.com/internship/detail/performance-marketing-internship-in-jaipur-at-trumpet-media1794928765) — Trumpet Media (score: 0)
-- [Campus Ambassador](https://internshala.com/internship/detail/campus-ambassador-programme-at-paprika-idea-labs1797506249) — Paprika Idea Labs (score: 0)
-- [Internship Experience @ Chambers of Adv. Bibhu Prasad Tripathy, Bhubaneswar; Researched Family and Contract Law Cases; No Stipend {S}](https://www.lawctopus.com/internship-experience-chambers-of-adv-bibhu-prasad-tripathy-bhubaneswar/) — See listing (score: 3)
-- [JOB POST: Advocate at Chambers of Venkat Rao, Mumbai [5–7 Years’ PQE; Litigation, Dispute Resolution & Arbitration]: Apply Now!](https://www.lawctopus.com/job-post-advocate-in-mumbai-at-chambers-of-venkat-rao/) — See listing (score: 1)
-- [Internship Experience @ Syed Khaleel Pasha and Advocates, Bengaluru; Assisted in Drafting Documents and Preparing Case Files; No Stipend {S}](https://www.lawctopus.com/internship-experience-syed-khaleel-pasha-and-advocates-bengaluru/) — See listing (score: 3)
-- [Legal Internship Opportunity at NGK Law Chambers, Hyderabad [2; On-site; Stipend Available]: Apply Now!](https://www.lawctopus.com/legal-internship-opportunity-at-ngk-law-chambers-hyderabad/) — See listing (score: 2)
-- [CfP: 2-Day International Conference on Intellectual Property Rights (ICIPR 2027) by IILM University, HNLU, CTIL-IIFT and WTO Chairs Programme [Online; Feb 25-26]: Submit by Feb 10](https://www.lawctopus.com/cfp-2-day-international-conference-on-intellectual-property-rights-icipr-2027/) — See listing (score: 1)
-- [JOB POST: Associate Legal Counsel (Litigation) at Google, Bengaluru & Gurugram [Full-Time; 2+ Years’ Experience]: Apply Now!](https://www.lawctopus.com/job-post-associate-legal-counsel-litigation-at-google/) — See listing (score: 3)
-- [Field Officer Vacancy At THDC India Limited - Live Law](https://news.google.com/rss/articles/CBMijgFBVV95cUxPM29oQW5NZUszV1RtUFhMbk1rYjBfU0lOLVZKQ1YzZFNLcllIRXF3em1CandDMU5ySXQ1aGNQVU9UN0d0ellnX0dwU0xzWjFkTmFBbDBNaWc2ZEQ2aUdPRjUzb0JtZmpNVlVlLUlZUVVxSHQ2cG56azc3cGM0QmZxcm1yaHFWZ3pZOGdDTFF30gGTAUFVX3lxTFBNbWhtdjRNZHZ5Y2toS3pfdldJQXA4VXZESno5WU5kWUVVb2VMVHQ3c1VodEIwbWFLOUJ1cWxzZGh2ZjJGLVdPRkZlUG5GZGFJVldHc013aldCb0FkcnJPdV9hWnJndGY4anpfcXdoVGhRVlpNR0ktYmhKQVhkZXg0clg4ZFdhWlJWVzV2aFFUWGx2QQ?oc=5) — See listing (score: 1)
-- [Law Officer Vacancy At Madhya Pradesh Public Service Commission - Live Law](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVRsZWt3OEs3bnpRRWpEaml3RW1yQnBsNkxQWTdRbDVRVzQwSTA2SGRWUjRYZnREZWZONDEyYzRLY0Q5dnRuSzVPeElkVHlvRktjMFp0ZkdOWGxzMlBlYmowMVBBNURSUlhSdlZLRWRQQ21ZOVJ1RDVPbl91eHBLUlE3U0R2VWhQRmxwUjFxZ0tFdjlTbnJhNzV2ZHVMek9VakxxaDVOcnXSAa4BQVVfeXFMTWVwcGtJYUNOcjIxUUtXLUQ4MDdvdklsQVo2OFR6Tlo4RGJzT2N0Y1liSnRycjFnOXc0a25rUEVnSUlEMlZ3bEMyME1WcS1NX2FGaldhN2xJelZYdWtDdl9Vby1sLW5YWEJIYUE5T2EydWFJYmMxRkdnX05oTUk2ZThVb1Z1NE9yX0ZRY3JORnJhMWpyX2tDZWszVUxQWXdzcXUzWEJrQUx6N2o1aWJ3?oc=5) — See listing (score: 2)
-- [Deputy Legal Adviser Vacancy At Commission For Air Quality Management In National Capital Region - Live Law](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOWRONDNHSERMOE1XWXVZRnE1WExPZ0tjUVZOZ1pQSGIyMV83V1BKQ005STk1N2NGUUxQb3Q2V1JwdFVJd01UTE5DalMydHZ1R20zYXhsZGt6Q1NFVFF1dXk0cXVmSVIycW14UDliYlRNeW9LM2xuMzBUVDVfMVV4OWV2LUdhT1N4ZE1VaGZjZkRLZDExdFBlM3dZWm5kM0ExRGNjbEhDdVVSSHhBUHFPZEtlLUFrdzdYWmg4X3VUcXNqRm81OWlNMTkyeFYyZTVtMjI4OdIB2gFBVV95cUxOb25MMkZBRlVOaEV4VWNGekJTUzRBV25HX0tsWXVTMEdkS0oxQnRmVElsdktlallXSlBMNWVXR2VtcnROemlwdWRHT18xdy1hTWlFYmt5c1NiSTNKcWJzNHc5czJMZ094XzVFNV9hdjJqbF9zTzhMYU9UZml0Z3FHb1lrWVRNYmhUdGRUNkl0dDhkWkxfdWo3OUFseFFjZ2h4dVlqOVcwY180ME1iYWk2SGszNVVxSUZ2d0MxYzJ4ZVdLa3g0MlJ6U1hPcUxlb3c4bDZSM1F5ZEgydw?oc=5) — See listing (score: 1)
-- [Winter Internship Program–2026-27 At Delhi State Legal Services Authority (DSLSA) - Live Law](https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTJnem9QakhpVTcyVS1Nb25feDcyX3VpdnE2Y1BPV2xaV3dJXzdnVGN6ZGx6TGtXSXRLSTZoSE02NkJRbEdlUGJ3VW9DUXg4OFdFQlFFYlgzRUVYMUNWVC10ODJ4TTY0RFA1WnAwUElDYjhSREI0b0o1NDV0OHJXX0dpZDdVaHlGN2ItZG9EelBtd1dUMUZmM3daWTRHRXBpX2o0bHJrUWRiSzBocF9qdUpyN1NidnNqd3lySdIBwgFBVV95cUxOVjB1ekw1Y2EwM1dRQTdRdzFaaGhUSEw4bmdoMDdkZVhEMUpjTTJ1S2xZcTRCbGtGUl96ckhCQlBFNzN5MHpGR2w2TFREdlNVak9qSktYcEFJZjNmaVI3OUFEOExieG1PcEhPd0cxdHVLTm03aUxNWkRPaG1zWnM5T2hUMWxUQjdYQ29WbGhVbHFNMXMwRk5BTTg2TXBaNXRyT0lKQzk5bG5OS21zVk94R196dVRNaUlOZHg3LUlRZWoyZw?oc=5) — See listing (score: 2)
-- [NLU Jodhpur finishes runner-up at 31st Stetson International Environmental Moot Court Competition  India Rounds](https://www.scconline.com/blog/post/2026/12/18/nlu-jodhpur-runner-up-31st-stetson-international-environmental-moot-court-competition/) — See listing (score: 0)
-- [TIAC Nikonov International Tech Moot 2026 brings together 14 teams from Uzbekistan and foreign law schools for international arbitration competition in Tashkent](https://www.scconline.com/blog/post/2026/12/17/tiac-nikonov-international-tech-moot-2026-14-teams-tashkent/) — See listing (score: 0)
-- [Enterprise Legal Managementfor Law Departments](https://www.elevate.law/elm/) — Elevate (elevate.law) (score: 4)
-- [AI-native Legal Work ManagementPlatform for Law Firms](https://www.lupl.com/) — Elevate (elevate.law) (score: 4)
+- [Full Stack Development](https://internshala.com/internship/detail/full-stack-development-internship-in-mohali-at-alphanumeric-ideas-private-limited1796793822) — Alphanumeric Ideas Private Limited (score: 0)
+- [Sales and Marketing](https://internshala.com/internship/detail/sales-and-marketing-internship-in-delhi-at-mymoneymantra1797588766) — MyMoneyMantra (score: 0)
+- [Business Analyst Cum Data Managing](https://internshala.com/internship/detail/business-analyst-cum-data-managing-internship-in-noida-at-arihant-publications1797591797) — Arihant Publications (score: 0)
+- [Internship Experience @ Daniel and Gladys, Chennai; Trademark Drafting, Court Visits and Drafting a Notice to an Infringing Party; No Stipend {S}](https://www.lawctopus.com/internship-experience-daniel-and-gladys/) — See listing (score: 3)
+- [CfP: International Journal of Law Mgmt & Humanities [Vol 9, Issue 6] | Free CROSSREF DOI | HeinOnline, Manupatra, Google Scholar | 1k+Libraries (Harvard, Oxford) | IF 7.010 | Submit by Dec 23](https://www.lawctopus.com/cfp-international-journal-of-law-mgmt-humanities-vol-9-issue-6/) — See listing (score: 1)
+- [Internship Experience @ Prosecution Counsel, Gorakhpur, Uttar Pradesh; Observed Criminal Court Proceedings and Drafted Bail Applications; No Stipend](https://www.lawctopus.com/internship-experience-prosecution-counsel-gorakhpur/) — See listing (score: 1)
+- [Internship Experience @ Chambers of Adv. Stalinraja, Madras High Court; Researched Cases and Drafted Legal Documents; No Stipend {S}](https://www.lawctopus.com/internship-experience-chambers-of-adv-stalinraja-madras-high-court/) — See listing (score: 2)
+- [JOB POST: IDIA Central Training & Materials Vertical Content Creators [2027; CLAT Subjects; Certificates]: Apply by Dec 30!](https://www.lawctopus.com/job-post-idia-central-training-materials-vertical-content-creators-2027/) — See listing (score: 1)
+- [Soulful Conversations with Bithika Anand: Prachi Dave, Managing Partner at Dhaval Vussonji & Associates](https://www.barandbench.com/interviews/soulful-conversations-with-bithika-anand-prachi-dave-managing-partner-at-dhaval-vussonji-associates) — See listing (score: 1)
+- [Read all Latest Updates on and about Associate (Indirect Tax Litigation & Advisory) - Live Law](https://news.google.com/rss/articles/CBMiekFVX3lxTE0tc2hJRXVzNXdJRWhUeEVmYU5qci1OVkNRWVFmV1lKQS1UQy1rRmlXOV9zSnV4TnVXTFp3YTN5d1g2bDBqUmU2dEpueUZ4U2I1b2lmUHVvUlNld3dpSDhJZlhvY3RXVjJPdE9WTWEwSS1LS005MEVkYXlR?oc=5) — See listing (score: 3)
+- [Support Person Vacancy At District Child Protection Unit, Rohtas - Live Law](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTU05WlkwWWFOZ0YyaTc2bHN5YVR1bEVkSnFyLUh3SGJmNFpZQWZ2UTN1dG1XN3JPVS14N1JIcUtVT201WjZuMXhLSkM1R2lGUWQzX3B3NTZYaWY5M1hDRnVLRG9DMlRlTVNWSmF2b25SSWdfMTNIc2V5VDByTEg1b2JJb1RBRHdfRjZQMDR0ZmNBSHNFSDlCOW96dnU5Z2Fpa19KdEx6VmfSAa4BQVVfeXFMTk9WODJVRVhPUGVNUDdERTRnVFdTRTdsQi1JQVdmSkJ1QlltZ0pzWWtHRS04WTRSQ2FTZDF1THdHUl8tVEpTRDdDTDZSSG9YNUoydG10MEFvanRxV1p0dkxfd1NVM1hmUWpYQ3NrTHhHdTR1bjhJdG1RRTQ1cHlQN2thS3ZLRmdiaEVmSWRrWnFWWGtSMEROdl8xVGlxbGxDeWNpM3c1THdnLThUZzZB?oc=5) — See listing (score: 0)
+- [Manager Vacancy At Deloitte Shared Services India LLP - Live Law](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSjRwbEl4dmtYVTc3M1ZWSzZkRk9aMXpMdHNLenM4U2RUTG9XY2JuNkhpSm5xRWlKMnpzVHFjbHZBZUlfTVExRVhzYi1iYTVfUklkWkpMZXJGbjFLLTJVVGNMNi11UFVoZ0xxdEgwNUtNZnRjM2RNd3pVMk5oVVJWSmFzbTlhUlpZTFhvc2ZVTXhpdnZoTjNpT2gySdIBoAFBVV95cUxObGNtOXZRZlVRY21WTUhhRmhnMHYwSkxyYW5Vcy1nQ2VxSjU5aThhOHNLNXhIZ1l6YzNtMTFoNk5wdEcxTG5oNzdMektVanJkcHFNQUFMUzJBbUtJM0ZKX2k0c0p2WnBIZVV0Q2duZENnUHNqcW01RjlPOU5ZVUQzOVNUaWV6VjNtaTVKNHEtLVlHckU3ZlpaRS0zZ0huZ2Jx?oc=5) — See listing (score: 4)
+- [Registrar Vacancy At Jammu & Kashmir National Law University - Live Law](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdWZyZEZmaWpvU1hwLTFFZXVCQjFBaE55RGRsaUI0a29XckUxcGFHNUpZSENxaUs5aWpDeUQ2bk5Qb3ZmVHRnc3NETEcyeDcwVElCdDF3R1diS2hjNzNmMk1pTklXYUwxVW1zcGpFSUxXbzg4YjBBS1JGelhJMXUwdWh2TDlCbDI1bVFrMjBTYjdjdTVjWVhqaUZ4cndHMC00N3fSAacBQVVfeXFMT3N3N2VfVXJKUExlLXhfZEtfWE50cmdwS2hNNGs4dmFxMzRaTy1ZMXg5NFBUeUtZSUd6Vm5sbi05d2VJa01pLTU0S2lleGdiNlc2QWpNVm9RYlRYWjhJcE93X1VyWEI1cjNDd2w2LVlSMk5hRU4tZm04OGNNc3BGSEVPUEFZUWtkQkYwLU53SkpmZFBhV2JDX1VYaFlYcnlId3VaMERIaTA?oc=5) — See listing (score: 0)
+- [Assistant Legal Adviser Vacancy At Directorate Of Enforcement - Live Law](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2pNSHlxZWNHNkM1dHJUcWxXd0labjFPMjcyYUJfQzdZaDVTaXc3OW5sdzdhUGdPUVM0dm5ITDlaZkRES1c5Y1QyX2Vyc2lqdjREMWctSEdzclBTTTkzaW9ndlBoT1lKa0RYM2pOQmlpODFmOWJwc1VXbVNBM0llcU52cGRhbUNQZW5DMHJsT0U5TmFyNDBZd2pBVlFHeXNYVTZCTkx30gGrAUFVX3lxTE4xZDV0TVRQTE13WDd3dXhUOGw5QnNOZ1B3SnV1eUsydmUxeHJ5bFVlRkNYeFc4MDU3OGVkRGUtVjRGYi1vY3JCMzhsR2FxYUtuUGV1V2lySl9PdE9ndlBWM2FadndmMjJqOEM4RWlMd291Mm1xVExOTzE5Yll0WEsyV2dVZlJjNndTdUQ1bzR0SHBYUUNoRlBGeVNvOVpYbzNkNjhXSXhmMTdTWQ?oc=5) — See listing (score: 1)
+- [Young Professional Vacancy At Directorate General Of Foreign Trade, Regional Authority, Ahmedabad - Live Law](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONmZYZUFCZFdMd1FYOXlUOWxNRnVjc2JlU3FiQXRYTEtxdGxGSkFPcUtfVGZiYnBuUUg5WmNvQmFnbGs3VUJlaVpsQXRvN256Si0zQTk3SXpvZTFub0pJN3dLMk5fbVVDVVpxM01oeThCN3lQd0YxTWtnUGJpWkJtLUpXbTZNX3NyM0F2dnkzUFc3VkpKVTdJY0lEZV9DakRzd3FENkgwVU8xUXBsamk5Y2JXc0dsaThpN21ReTVuUnRaSUtDZVY5Y0dKUmNGMTN3V0Y00gHYAUFVX3lxTE9zN3FjTTFQaWRka2tmWDZydzl4dVVsOGs2c0pZdDdMaGtSU1IweXVkWE9pNTExV3JDMDBoMVNGYlBYaTBQYkFrQV9MSnVqeHJFb0lsWDV1QjJjbHZxeVp5VmJzcUNYd0thMEJPam9aUFNCM1VfVmhsa3RpOXZ1Nk1aTmZ1VGFNNGJXQklzdjFKUnAwUzIwbHp2UERKUXJFc1Q3RzllVkdMOGx4TXVoSVRuN2ZFeGhhbnVlTlZyLXFGcGxVY1JRY2RqOWVtZ09KLU1lTmF6RmtZbQ?oc=5) — See listing (score: 4)
+- [Sections 26(1) & 26(2) Of Competition Act; Non-Grant Of Hearing Opportunity Dilemma - Live Law](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3NfbzNkLUx5bUxDY2dDNXJwYndRd3p4UUJvQURnT2VqQzJkaElFMGFWVWJWT2gwQ1Z5RFBCNjdWMXAxNTdEM1BSTG12Ymc2akpZUGtSbm1ETUE0d1UyRzBFQURYRHl0LXAtNXhaOEJ5QnZON0Znb21BcXNqNnZlTkRZTndOeDRrcjB1UHRnX2xZYW1Zb01n0gGcAUFVX3lxTE1QMGxtZnF0M01iYndqMDRaWTZ1N3dPU2otVWJHSGJ3Zm1GWE9DX2VJektUekcyMzVycVVmMkdjMHZ5djBpcEJod2EtM1lkdWJIbV85Tzl2U1R1dnhHRWlrdmpoVWppMHk4RWh4WFY1bF9hOTFkemVOVTVXQWVOWkxfdUk2dUVFa0JCSGMyV1gwUkhsV3Q3Tkh5d1gyLQ?oc=5) — See listing (score: 0)
+- [National Law University, Jodhpur wins Negotiation Segment at 4th NMIMS International Negotiation and Mediation Competition 2026](https://www.scconline.com/blog/post/2026/12/19/nlu-jodhpur-wins-negotiation-segment-nmims-competition-2026/) — See listing (score: 0)
+- [S&R Associates Advises SKYY Desserts (Go Zero) on Proposed INR 4.29 Billion Acquisition by Kwality Wall’s (India)](https://www.scconline.com/blog/post/2026/12/19/sr-associates-advises-go-zero-kwality-walls-acquisition/) — See listing (score: 0)
 
 </details>
