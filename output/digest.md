@@ -1,64 +1,49 @@
-# Legal Job Digest — 2026-12-24
+# Legal Job Digest — 2026-12-25
 
-<details><summary>⚠ 2 issue(s) this run — click to expand</summary>
+<details><summary>⚠ 4 issue(s) this run — click to expand</summary>
 
+- **LawFoyer:** WP REST API returned 0 job-relevant posts
+- **Firm: AZB & Partners:** career page fetch failed after retries
 - **Firm: LawFoyer — Law Firm Internships:** career page fetch failed after retries
 - **Firm: LawFoyer — Law Firm Jobs:** career page fetch failed after retries
 
 </details>
 
-**5 relevant new listing(s) found.**
+**3 relevant new listing(s) found.**
 
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-kolkata-at-lex-resolutio1798026058)
-- **Company:** Lex Resolutio
-- **Source:** Internshala (corporate-law)
-- **Fit score:** 8/10
-- **Why:** Corporate‑law internship at Lex Resolutio aligns with the candidate's transition to corporate practice.
-
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-delhi-at-eleven-lex-partners1798019545)
-- **Company:** Eleven Lex Partners
-- **Source:** Internshala (legal-research)
-- **Fit score:** 6/10
-- **Why:** Legal research at Eleven Lex Partners may involve corporate matters, offering moderate fit.
-
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-delhi-at-horiba-india1798024990)
-- **Company:** HORIBA India
-- **Source:** Internshala (law)
-- **Fit score:** 6/10
-- **Why:** Legal position at HORIBA India could involve corporate compliance or contract work.
-
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-delhi-at-the-debt-rescuers-advisory-llp1798098510)
-- **Company:** The Debt Rescuers Advisory LLP
-- **Source:** Internshala (legal-research)
-- **Fit score:** 5/10
-- **Why:** Legal research at a debt advisory firm is somewhat relevant but not clearly corporate or transactional.
-
-### [Project Nyayaartha – Cohort XII Online Internship Programme by Vankdari Legal [4 Weeks; Unpaid]: Apply by Jan 3](https://www.lawctopus.com/project-nyayaartha-cohort-xii-online-internship-programme-by-vankdari-legal/)
+### [Internship Experience @ Consiliario Multidisciplinary LLP, Bangalore; Reviewed Corporate Law Provisions and Procedures; No Stipend {S}](https://www.lawctopus.com/internship-experience-consiliario-multidisciplinary-llp-bangalore/)
 - **Company:** See listing
 - **Source:** Lawctopus
-- **Fit score:** 5/10
-- **Why:** Online legal internship may involve research but lacks clear corporate focus.
+- **Fit score:** 8/10
+- **Why:** Consiliario Multidisciplinary LLP internship involves corporate law provisions, fitting the target profile well.
+
+### [Internship Experience @ Fox & Mandal, Kolkata; Prepared Case Briefs and Drafted Legal Notices; Stipend Available](https://www.lawctopus.com/internship-experience-fox-mandal-kolkata-prepared-case-briefs/)
+- **Company:** See listing
+- **Source:** Lawctopus
+- **Fit score:** 7/10
+- **Why:** Fox & Mandal is a well-established firm providing good corporate/dispute exposure suitable for an early-career transition.
+
+### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-mumbai-at-tax-o-smart-llp1798112104)
+- **Company:** Tax-O-Smart LLP
+- **Source:** Internshala (law)
+- **Fit score:** 6/10
+- **Why:** Tax-O-Smart LLP offers corporate/tax legal exposure, aligning with the candidate's transition from litigation to corporate law.
 
 
-<details><summary>18 lower-relevance listings (click to expand)</summary>
+<details><summary>13 lower-relevance listings (click to expand)</summary>
 
-- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-multiple-locations-at-learniee1798085368) — Learniee (score: 4)
-- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-mohali-at-sunil-mallan-adv1798095061) — SUNIL MALLAN Adv (score: 2)
-- [Law/Legal](https://internshala.com/internship/detail/part-time-law-legal-internship-in-multiple-locations-at-rihai-foundation1798022402) — Rihai Foundation (score: 3)
-- [Full Stack Development](https://internshala.com/internship/detail/full-stack-development-internship-in-mohali-at-alphanumeric-ideas-private-limited1797855796) — Alphanumeric Ideas Private Limited (score: 0)
-- [CfP: White Black Legal – International Journal of Law [Vol. 4, Issue 1, ISSN 2581-8503] Indexed at 16 Databases, MANUPATRA, Google Scholar, DOI, PIF 6.435: Submit by Dec 28](https://www.lawctopus.com/cfp-white-black-legal-journal-of-law-vol-4-issue-1/) — See listing (score: 0)
-- [Internship Experience @ District Courts Complex, Amritsar; Learned Courtroom Practices and Client Handling; No Stipend](https://www.lawctopus.com/internship-experience-district-courts-complex-amritsar/) — See listing (score: 2)
-- [Internship Experience @ Juris Consult, Bangalore; Attended Court Hearings, Conducted Legal Research, and Prepared Case Files; No Stipend {S}](https://www.lawctopus.com/internship-experience-juris-consult-bangalore/) — See listing (score: 3)
-- [Internship Experience @ Noida Legal Service Trust (Online); Worked on Socio-Legal Awareness, Case Research, and PIL Filing; No Stipend](https://www.lawctopus.com/internship-experience-noida-legal-service-trust-online/) — See listing (score: 3)
-- [CfP: 2nd International Conference on Queer Futures by Bennett University, Greater Noida [Hybrid; April 7-8]: Submit Abstracts by March 10](https://www.lawctopus.com/cfp-2nd-international-conference-on-queer-futures-by-bennett-university/) — See listing (score: 0)
-- [JOB POST: Associate – Recovery Team at Moulick Law Office, Advocates & Solicitors, New Delhi [2 Vacancies; Freshers Can Apply]: Apply by Dec 27](https://www.lawctopus.com/job-post-associate-recovery-team-at-moulick-law-office-advocates-solicitors-new-delhi/) — See listing (score: 2)
-- [JOB POST: Junior Advocate at Adv. Kinjal Dedhia & Associates, Mumbai [Family & Matrimonial Law; Immediate Joining]: Apply Now!](https://www.lawctopus.com/job-post-junior-advocate-at-adv-kinjal-dedhia-associates-mumbai/) — See listing (score: 1)
-- [JOB POST: Associate – Indirect Tax at SM Legal Advocates & Solicitors, Kolkata [Full-time; On-site; 2+ Years’ PQE]: Apply Now!](https://www.lawctopus.com/job-post-associate-indirect-tax-at-sm-legal-advocates-solicitors-kolkata/) — See listing (score: 3)
-- [JOB POST: Dean at School of Law, Brainware University, Barasat [Full-Time; 10+ Years’ Experience; Salary up to ₹1.5 L/Month]: Apply Now!](https://www.lawctopus.com/job-post-dean-school-of-law-at-brainware-university-barasat/) — See listing (score: 0)
-- [Public Prosecutor Vacancy At Kerala State Legal Advisers (Vigilance And Anti - Corruption Bureau) Service - Live Law](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTW5WNnlPT19VY0ZnbXNJYjZrSmlIV0RqRlZFc2l3ZU5Oc3ZQOFBXT09DdTFQVGlvclQ0dVBrOXJ2WWZFdTJYZDBqQXlDTmZVY2lRSnF6eWZBb3B5R3g2YnpKTmd0ZkowdWpqRGNkX2QxQUZpdzZLTkRLdU9DVFdSb0tlRDAwcEtzZVBqRVRiNlRUeWo1NnNJc0FnUURkOGlMQldHOEg4emUwZWI1aExZOTVKQUowSll3NUNPaXkwRG5xQXFvMUxuTnRSeFd3aXh1ZnQ5d3hqaERJdjjSAeABQVVfeXFMTzlLeVVtWGY0cm0xazZpOVZxZzMwbE1COXhTQ190N0V0U0RlWUt3dy1lNEtZaVhlN24tYi1MZ1J5RE4yZEpJeTgwMlhHTi1Damg5NUFrRVBPSzh4a21raVdFTlZIRkZ3RFdRSkh5RVl3MkphTHI4UXFTa29pSVFZRzJGbzhFclhFdm9zRlRMeV9qUkRkalJybXVSTVZVVzJUclczU2RZSWcxSjFqOWhGTEVUek5pTjYtdDlmeTVjcVlMeUFNZk9qTDNGdURGcGloWUtOSEcteURFemFKVUpWRTA?oc=5) — See listing (score: 0)
-- [Research Fellow Vacancy At Punjabi University - Live Law](https://news.google.com/rss/articles/CBMikAFBVV95cUxON1F6RjNHRV9SdXBSa3NZVUZQNzJLQS11TDh4d0tXdl81X3I5RnI5ZDdWVFpmd1loMHFvenZJTm1VUmNhRHEwbDNsVGFMLW50RzBEdjdabDcwd0ZCakxfS0I1RHR0dTI2eTlldkFDTmhQTlJwUUNYTW01S3dibjRITnIwSXg5RmpRSF9JamN0cXTSAZYBQVVfeXFMT240RGYzUGFyWXZCX1pydzM4SzFadTRTZTNOYVlIa0lGa0hsb2o4NkRkdUFPWkZoT3ZCSUhYbU0zTjdLazhYY2hicEdadFM4czNGc1VtTERSelQ4X3h4SW9Rd2czcHRxMEtrTE92OGVTa1BvZFhVa0Jqb1Y4QUwtNVFmVFJjWjNSTlRkeGVmZmQyc1FvVDdB?oc=5) — See listing (score: 2)
-- [Additional Public Prosecutors Vacancy At Valsad District, Gujarat - Live Law](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFVoMkdsNHh2c203QkVHaWROSGVFQVUyTU1VVFFYTmloaWJlNWk2R0lxYzBJQVhMUF81cTBFSGo5bEl1Y2xiR2pBNy1OVTczLWlHZU5UY21xWEkwUGpnQW9mZVpEenM4WmRPXzBaRjlhRk9BXzYyWmFzMW9MVUJmSFE5REJTRHF5aG5QSlRMeDN6TC0ydGZmckswSkloekxyNlcxU3dTZ2YyZ9IBrwFBVV95cUxPQ05vamZTMTk0LWhQUXVCZEIweUxPRGpWOHkyanJsSG5kZldja0RHczJBLUFGNG93OFZaUVY2bGRhN3d5NVJFRlpyNTdZdWtQSFJnbW9OX1daV3JUM25SMml6aXdHTXNUUTF6RDNfbFVnTVpEc25SQzAzcmNtdV9zNWM5SWRLQnVlVkNlUVVLSHd2b0toZlo1YjBxT3BwWmdWbDh3MTBRcGVuX2VpUjV3?oc=5) — See listing (score: 0)
-- [Special Judicial Magistrate Vacancy At District Of Jalaun At Orai, Uttar Pradesh - Live Law](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcE9qb0RiN0FTbW1aekZnWGRWX1BJQmZLQmR4YS1MQ01FT3p1QXViR1ZoV0pjdlRESDExNVI2X0lWRUFWTmI5cjlGelBBTEJnWVc1a3pXRmoyNDdJWVplTHZJajhCTzBsSktLbWlBcS1QREtZWlFGaV9EUkt2Ym9aUEhRT1U1U21VUmx5WFFpWkFxaVBQaWw2TFFMZnBzdnl3aGRsZjJHdlE4WnJLMUNNOThKV2lral9zVFhTX2JB0gHDAUFVX3lxTE5QbFprUXFGa05FSUNzTVpEU2dhYkVMRVlEQXBGaEVOczJYRktKM09rbldfRTZhQ29pTlJNbXJndFJnS1ZtbXl5WldnZldiSWF4VTZNOFl0X0pEbEw5akNnSHZ0V2JDSFc2RnJoYzFsY3NTcTk2Z1NaenROZ2JRdXV2SklzOWYtbzNRM3dQbVhka2lMdUNfcUc5X1RTazVnYTM0cDdyUUE5dk9zQnFSb2pJeGl0emU4SjQ3UTQ4T3l5Uk5XQQ?oc=5) — See listing (score: 0)
-- [S&R Associates advises book running lead managers on Oravel Stays (Prism)’s INR 33.50 billion IPO](https://www.scconline.com/blog/post/2026/12/24/sr-associates-advises-book-running-lead-managers-oravel-stays-prism-ipo/) — See listing (score: 2)
+- [Executive Assistant (Founders Office)](https://internshala.com/internship/detail/executive-assistant-founders-office-internship-in-mumbai-at-storymirror-infotech-private-limited1798017295) — StoryMirror Infotech Private Limited (score: 3)
+- [Internship Experience @ Ministry of Law and Justice, Department of Legal Affairs, New Delhi; Researched Notarial Laws and Electronic Notarisation; Stipend of Rs. 5k](https://www.lawctopus.com/internship-experience-ministry-of-law-and-justice-new-delhi/) — See listing (score: 4)
+- [Internship Experience @ District and Sessions Court, Kanpur; Worked on Legal Drafting, Research and Maintaining Case Diaries; No Stipend](https://www.lawctopus.com/internship-experience-district-and-sessions-court-kanpur-u-p/) — See listing (score: 1)
+- [JOB POST: Associate at Daksh Chambers, New Delhi [In-Person; 2+ Years’ Litigation Experience; Jan 2027 Start]: Apply Now!](https://www.lawctopus.com/job-post-associate-at-daksh-chambers-new-delhi/) — See listing (score: 2)
+- [JOB POST: Content Writer at Utkrishtha Law Offices, New Delhi [Full-time; Work from Office]: Apply Now!](https://www.lawctopus.com/job-post-content-writer-at-utkrishtha-law-offices-new-delhi/) — See listing (score: 2)
+- [Internship Opportunity at Proud Legal Digital Advocacy, Mohali [Offline; 2 Months; Paid]: Apply Now!](https://www.lawctopus.com/internship-opportunity-at-proud-legal-digital-advocacy-mohali/) — See listing (score: 3)
+- [Special Judicial Magistrate Vacancy At District Of Jalaun At Orai, Uttar Pradesh - Live Law](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcE9qb0RiN0FTbW1aekZnWGRWX1BJQmZLQmR4YS1MQ01FT3p1QXViR1ZoV0pjdlRESDExNVI2X0lWRUFWTmI5cjlGelBBTEJnWVc1a3pXRmoyNDdJWVplTHZJajhCTzBsSktLbWlBcS1QREtZWlFGaV9EUkt2Ym9aUEhRT1U1U21VUmx5WFFpWkFxaVBQaWw2TFFMZnBzdnl3aGRsZjJHdlE4WnJLMUNNOThKV2lral9zVFhTX2JB?oc=5) — See listing (score: 0)
+- [Additional Public Prosecutors Vacancy At District Court, Mahisagar, Gujarat - Live Law](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlRpMDd2dzZad1puektfdElJdE0tNW9OT2xrT1dXR3NFaUdKbEM4VzJUeGxYVFpYYUpZVTVseTRUSzY1cjJjTks4S2RiVFoxRHZWNC1TbWowRV9TaWV1VDdEUlgtM2pDbnRYZ0VfVUYtS25GQnlVcURJbTduQ2ItVnhwMVBXcHJlc1hhd2VNOWpyd3RQdk9zSUhDQ2ZmZWpQY0xMbURtTjdzNVZrV0xpaVdGdFhLUdIBuwFBVV95cUxOMWd5UUpLUFlhREMyV3VHVmZsYTNRcmxuT0hpbWlzTUFFT0pJdHdZczQtZlM5b2MyT3ZETmJCSE1VTFlGSERXTzM0emVYSTVJN2k0TFozX3dwdk0xdjdYTS1sbDJtNWpNU3psSmtpVWZkaGVwblY5enNnUlV3anplaUV2T19RS29XcjlTa0tzY3o3ZU43akdUaTY4VU9rLVlOSDlCTWNIZUN6Q1NfVEFMSU95UjJJc0ZXX0NJ?oc=5) — See listing (score: 0)
+- [Judicial Member Vacancy At Goods And Services Tax Appellate Tribunal (GSTAT) - Live Law](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNnY4c1VNUEZWREotazRITzExVUZ6dlpoaGpoOWtDRHFaRGpfV3kxalFlTmJHMUZ4NVEwQ2ZDR1RQcjBYdFNLNUtLa05mZlNHS0xrRG5NamxXdEY3MVltUlVkUzQybXdHVFRUcGVfLXV0WVZMcXNNeEhIV2dWN0thQTNSMkJYWHo0aXBkdTVSMXhkdUpERzFTVXZkTWF5NGlDSjY5NGQ3S1lIUHJQOW9fZHVRRl9hOXPSAbwBQVVfeXFMTmVMMEpyenNHU2N1aHd5VGQ5V1Z5VzhCMGdxS2NEdW5CZnlQb2dYZjl0Tlp1TTRLcktwdjNRbEdIdVpzRW1IY3JpblNDb2xoS1Y0RVRpVzVjbXZad284WmJpUEc1N3duX01nSGROb19TR194WmVWeDJBNVg4a3lwdDhWeTY0MDdCakY3RXVZdnVIYUhkUHE1ZkpKNkNhZ2dCaVFUN3JXTFFmNm4wVk9JNlByZGM2aEF5WFQwcms?oc=5) — See listing (score: 0)
+- [Additional Public Prosecutors Vacancy At Tapi District, Gujarat - Live Law](https://news.google.com/rss/articles/CBMipwFBVV95cUxNc1ByNUNYUVhoQVhrQzREQ25LbFc1cWY0U0h2WnZmQVgyazN0ZW1XSDRidjlRcnJnY0N0OVhWSXY5M3RUeGVPMllfM2pJOWRxdG1Xenp2M3ZzLTVlOG1fc3NPc2RReVB3MXk2X0VRTnI3T2lab0FyOHBvbThMU1U2Q0VaZUlCYzBLbmNLSENBQTBlRXhHYjNWaW9yd0lBdGxTVXl6OFlPVdIBrAFBVV95cUxNSVo3b3VCNmtmWV9rdTRHNjRVN3dCS096c1NQSTdSZWJadHNrcTc3MldINUJzSVR5RmliSVM5c2RhLWJ6NFRZaTVIUTMyZ0NMQ1V2RGdsQnM4Nlk3eVdxR0tPSXo4OFFmWFV1YW8yMmNqcWlyVXhLeDQwOEkwVks4c3NxVkQ5eWtVb210OFNwZnVMa1lnRTB0NWxkZlpEcjQ0ZkhITUV5dU1oVHpa?oc=5) — See listing (score: 0)
+- [District Public Prosecutor Vacancy At Bharuch District, Gujarat - Live Law](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR29VMjBiY1lLWUY2bE9LdGxtdlRDNUthT05zREhiRk9lRXZWRVJaRmFSWlBTd2pwemUyLU9vNFdyVkNoUVVVZnRGSG9fdnozeDJ5Uzk1NDBCQXU1LVZSUmJPLU9hMjFqaWhETDZwUWE5Qmg4Z3J0LWpUazJzUURtMEFZZkVIRWdyd0wxSldXbEk4WFoxZU9pbDhwbUZIcjZLcE5fZUw2d9IBrAFBVV95cUxPU0RPc3lNa2o1NGxCeUQ3UEdtU2o5NU5OaVVKV19yMXdkS0lBX3Z5X2kyVmNGWHQ0QWlVdVhyOWNnWTdVWnY5WGJfamtWWE44NUhGbjhRY0ZPLTJJYlNqQ3dvQ0NiSVFmOUFiZkNVazFxRUlKWWVpYXhGZzA5YUVPNC1qcGVNc3BQWlhWSTMzbHU4dFRMR09nNGdtV2lnNWhMdzhTU0JIUzl6MmJy?oc=5) — See listing (score: 0)
+- [Additional Public Prosecutor (Tenure) Vacancy At The Court of I Additional Sessions Judge, Hanumakonda,... - Live Law](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdDBFSVd2WnNvc2dRVUc2YS0tS3FKTWdmNDBpMEZHQzFJQ2FGcktVSVNHN3NYOHBzMGFsZkExUU9fRW1DLV9ocDR1ajFBNXRQcmZocDZCNUg2bmJiTDVFN2toQl9VWXpxNWQxNHZrRmNxLWFaTWJqcXFCcHVwN3ZRbkpxNzNXd0VrVDZ3Ymt4YklGV2dKMmVXQ055ejE3RXNTQ0xHNm15Y1FEYVVVSGs0aWxlUTZNNmlmWm1uTmNhQmNsQ2FBaVk1cmdkSktWVm1VcGlVckQ3cFpQU3k5WVlVb0c1S0gyUdIB6wFBVV95cUxPdHUyNnROVjM3RHl2a2lUT2k2eWsyRFFRWVFjaV9SZ2hKY3NublpzOWdvR2pHZlZmelJyU0xrRHMxZTRJRF91MmwzeVBfb05RdnIwUHl0bUFFSmw1MDl4N2E3Ri1jZFNyTlEwa25PZlVrMzcwcGk0RExMM3dQeDhjTWp0Y2djSTVkOHhPZ2RrOGgzU21ieWhNeGxtRy02a19ubXhGXzNNcXpla0hrY0duX2xYSHhQM3l4emh2eC1qYmE2Qk1yT1R6S0dBMGxOTTNYekZ2MkZZOUVET080OERMRTJyRmJqZ05IOTRr?oc=5) — See listing (score: 0)
+- [GST on corporate guarantees without any consideration: Sterlite Power Transmission Limited & Ors. V. Union of India & Ors., Delhi High Court](https://cms-induslaw.com/en/ind/publication/gst-on-corporate-guarantees-without-any-consideration-sterlite-power-transmission-limited-ors.-v.-union-of-india-ors.-delhi-high-court) — IndusLaw (score: 1)
 
 </details>
