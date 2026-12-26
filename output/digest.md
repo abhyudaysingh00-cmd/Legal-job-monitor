@@ -1,4 +1,4 @@
-# Legal Job Digest — 2026-12-25
+# Legal Job Digest — 2026-12-26
 
 <details><summary>⚠ 4 issue(s) this run — click to expand</summary>
 
@@ -9,41 +9,36 @@
 
 </details>
 
-**3 relevant new listing(s) found.**
+**2 relevant new listing(s) found.**
 
-### [Internship Experience @ Consiliario Multidisciplinary LLP, Bangalore; Reviewed Corporate Law Provisions and Procedures; No Stipend {S}](https://www.lawctopus.com/internship-experience-consiliario-multidisciplinary-llp-bangalore/)
-- **Company:** See listing
-- **Source:** Lawctopus
-- **Fit score:** 8/10
-- **Why:** Consiliario Multidisciplinary LLP internship involves corporate law provisions, fitting the target profile well.
-
-### [Internship Experience @ Fox & Mandal, Kolkata; Prepared Case Briefs and Drafted Legal Notices; Stipend Available](https://www.lawctopus.com/internship-experience-fox-mandal-kolkata-prepared-case-briefs/)
-- **Company:** See listing
-- **Source:** Lawctopus
-- **Fit score:** 7/10
-- **Why:** Fox & Mandal is a well-established firm providing good corporate/dispute exposure suitable for an early-career transition.
-
-### [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-mumbai-at-tax-o-smart-llp1798112104)
-- **Company:** Tax-O-Smart LLP
-- **Source:** Internshala (law)
+### [Law/Legal](https://internshala.com/internship/detail/work-from-home-part-time-law-legal-internship-at-legalvise1798260135)
+- **Company:** Legalvise
+- **Source:** Internshala (legal)
 - **Fit score:** 6/10
-- **Why:** Tax-O-Smart LLP offers corporate/tax legal exposure, aligning with the candidate's transition from litigation to corporate law.
+- **Why:** General legal role at a legal tech company offering potential exposure to tech-related legal work.
+
+### [Manager (Legal) Vacancy At Bihar Industrial Area Development Authority - Live Law](https://news.google.com/rss/articles/CBMirwFBVV95cUxOR1NYd3FhNGNnRDR4MDk2UlFMY25VSHBtaGgxMXBSQlB5dlJpNjg4RDlRR2dLTk1FQ3VyUmQ4ajZaYzJaWkJHaXh5UVhaMHVfT3JHWF83bjA5M1dobFJUeWdLQUhqVFpXSTJZT25BSUxGNV9WVUhJZnFKc20wbFpmRVdIeFJQMXVoN2h6NFB0X3lNTkRFNjZjR01Zbzh6d3VMOXEwZHFuRUZ3bGF5aTMw0gG0AUFVX3lxTFBSUFRldng0b0wyWTQ1c1RXOHBfckJqc0I0WWwwVzVIVkY2eHhmMzBMSG50OEdTeXYxcGJ5NmVLMDVoWnBwQWIyenRhTDR6LTk1OU1lN0xTSkwwbVpEcUk4YkJXSHUwZ2VtZGE2d0E2bGV3Nm9wS1pDYzZwSEdHTnRyeGx6YU1DdHpwcko4dVhFQUdzSUhFUXZsMjl5SU12NDJNLV9Jemh4cGJQMDVfYjBEUHluMA?oc=5)
+- **Company:** See listing
+- **Source:** LiveLaw
+- **Fit score:** 5/10
+- **Why:** In-house legal manager role at an industrial authority involving corporate/commercial governance matters.
 
 
-<details><summary>13 lower-relevance listings (click to expand)</summary>
+<details><summary>14 lower-relevance listings (click to expand)</summary>
 
-- [Executive Assistant (Founders Office)](https://internshala.com/internship/detail/executive-assistant-founders-office-internship-in-mumbai-at-storymirror-infotech-private-limited1798017295) — StoryMirror Infotech Private Limited (score: 3)
-- [Internship Experience @ Ministry of Law and Justice, Department of Legal Affairs, New Delhi; Researched Notarial Laws and Electronic Notarisation; Stipend of Rs. 5k](https://www.lawctopus.com/internship-experience-ministry-of-law-and-justice-new-delhi/) — See listing (score: 4)
-- [Internship Experience @ District and Sessions Court, Kanpur; Worked on Legal Drafting, Research and Maintaining Case Diaries; No Stipend](https://www.lawctopus.com/internship-experience-district-and-sessions-court-kanpur-u-p/) — See listing (score: 1)
-- [JOB POST: Associate at Daksh Chambers, New Delhi [In-Person; 2+ Years’ Litigation Experience; Jan 2027 Start]: Apply Now!](https://www.lawctopus.com/job-post-associate-at-daksh-chambers-new-delhi/) — See listing (score: 2)
-- [JOB POST: Content Writer at Utkrishtha Law Offices, New Delhi [Full-time; Work from Office]: Apply Now!](https://www.lawctopus.com/job-post-content-writer-at-utkrishtha-law-offices-new-delhi/) — See listing (score: 2)
-- [Internship Opportunity at Proud Legal Digital Advocacy, Mohali [Offline; 2 Months; Paid]: Apply Now!](https://www.lawctopus.com/internship-opportunity-at-proud-legal-digital-advocacy-mohali/) — See listing (score: 3)
-- [Special Judicial Magistrate Vacancy At District Of Jalaun At Orai, Uttar Pradesh - Live Law](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcE9qb0RiN0FTbW1aekZnWGRWX1BJQmZLQmR4YS1MQ01FT3p1QXViR1ZoV0pjdlRESDExNVI2X0lWRUFWTmI5cjlGelBBTEJnWVc1a3pXRmoyNDdJWVplTHZJajhCTzBsSktLbWlBcS1QREtZWlFGaV9EUkt2Ym9aUEhRT1U1U21VUmx5WFFpWkFxaVBQaWw2TFFMZnBzdnl3aGRsZjJHdlE4WnJLMUNNOThKV2lral9zVFhTX2JB?oc=5) — See listing (score: 0)
-- [Additional Public Prosecutors Vacancy At District Court, Mahisagar, Gujarat - Live Law](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlRpMDd2dzZad1puektfdElJdE0tNW9OT2xrT1dXR3NFaUdKbEM4VzJUeGxYVFpYYUpZVTVseTRUSzY1cjJjTks4S2RiVFoxRHZWNC1TbWowRV9TaWV1VDdEUlgtM2pDbnRYZ0VfVUYtS25GQnlVcURJbTduQ2ItVnhwMVBXcHJlc1hhd2VNOWpyd3RQdk9zSUhDQ2ZmZWpQY0xMbURtTjdzNVZrV0xpaVdGdFhLUdIBuwFBVV95cUxOMWd5UUpLUFlhREMyV3VHVmZsYTNRcmxuT0hpbWlzTUFFT0pJdHdZczQtZlM5b2MyT3ZETmJCSE1VTFlGSERXTzM0emVYSTVJN2k0TFozX3dwdk0xdjdYTS1sbDJtNWpNU3psSmtpVWZkaGVwblY5enNnUlV3anplaUV2T19RS29XcjlTa0tzY3o3ZU43akdUaTY4VU9rLVlOSDlCTWNIZUN6Q1NfVEFMSU95UjJJc0ZXX0NJ?oc=5) — See listing (score: 0)
-- [Judicial Member Vacancy At Goods And Services Tax Appellate Tribunal (GSTAT) - Live Law](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNnY4c1VNUEZWREotazRITzExVUZ6dlpoaGpoOWtDRHFaRGpfV3kxalFlTmJHMUZ4NVEwQ2ZDR1RQcjBYdFNLNUtLa05mZlNHS0xrRG5NamxXdEY3MVltUlVkUzQybXdHVFRUcGVfLXV0WVZMcXNNeEhIV2dWN0thQTNSMkJYWHo0aXBkdTVSMXhkdUpERzFTVXZkTWF5NGlDSjY5NGQ3S1lIUHJQOW9fZHVRRl9hOXPSAbwBQVVfeXFMTmVMMEpyenNHU2N1aHd5VGQ5V1Z5VzhCMGdxS2NEdW5CZnlQb2dYZjl0Tlp1TTRLcktwdjNRbEdIdVpzRW1IY3JpblNDb2xoS1Y0RVRpVzVjbXZad284WmJpUEc1N3duX01nSGROb19TR194WmVWeDJBNVg4a3lwdDhWeTY0MDdCakY3RXVZdnVIYUhkUHE1ZkpKNkNhZ2dCaVFUN3JXTFFmNm4wVk9JNlByZGM2aEF5WFQwcms?oc=5) — See listing (score: 0)
-- [Additional Public Prosecutors Vacancy At Tapi District, Gujarat - Live Law](https://news.google.com/rss/articles/CBMipwFBVV95cUxNc1ByNUNYUVhoQVhrQzREQ25LbFc1cWY0U0h2WnZmQVgyazN0ZW1XSDRidjlRcnJnY0N0OVhWSXY5M3RUeGVPMllfM2pJOWRxdG1Xenp2M3ZzLTVlOG1fc3NPc2RReVB3MXk2X0VRTnI3T2lab0FyOHBvbThMU1U2Q0VaZUlCYzBLbmNLSENBQTBlRXhHYjNWaW9yd0lBdGxTVXl6OFlPVdIBrAFBVV95cUxNSVo3b3VCNmtmWV9rdTRHNjRVN3dCS096c1NQSTdSZWJadHNrcTc3MldINUJzSVR5RmliSVM5c2RhLWJ6NFRZaTVIUTMyZ0NMQ1V2RGdsQnM4Nlk3eVdxR0tPSXo4OFFmWFV1YW8yMmNqcWlyVXhLeDQwOEkwVks4c3NxVkQ5eWtVb210OFNwZnVMa1lnRTB0NWxkZlpEcjQ0ZkhITUV5dU1oVHpa?oc=5) — See listing (score: 0)
-- [District Public Prosecutor Vacancy At Bharuch District, Gujarat - Live Law](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR29VMjBiY1lLWUY2bE9LdGxtdlRDNUthT05zREhiRk9lRXZWRVJaRmFSWlBTd2pwemUyLU9vNFdyVkNoUVVVZnRGSG9fdnozeDJ5Uzk1NDBCQXU1LVZSUmJPLU9hMjFqaWhETDZwUWE5Qmg4Z3J0LWpUazJzUURtMEFZZkVIRWdyd0wxSldXbEk4WFoxZU9pbDhwbUZIcjZLcE5fZUw2d9IBrAFBVV95cUxPU0RPc3lNa2o1NGxCeUQ3UEdtU2o5NU5OaVVKV19yMXdkS0lBX3Z5X2kyVmNGWHQ0QWlVdVhyOWNnWTdVWnY5WGJfamtWWE44NUhGbjhRY0ZPLTJJYlNqQ3dvQ0NiSVFmOUFiZkNVazFxRUlKWWVpYXhGZzA5YUVPNC1qcGVNc3BQWlhWSTMzbHU4dFRMR09nNGdtV2lnNWhMdzhTU0JIUzl6MmJy?oc=5) — See listing (score: 0)
-- [Additional Public Prosecutor (Tenure) Vacancy At The Court of I Additional Sessions Judge, Hanumakonda,... - Live Law](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdDBFSVd2WnNvc2dRVUc2YS0tS3FKTWdmNDBpMEZHQzFJQ2FGcktVSVNHN3NYOHBzMGFsZkExUU9fRW1DLV9ocDR1ajFBNXRQcmZocDZCNUg2bmJiTDVFN2toQl9VWXpxNWQxNHZrRmNxLWFaTWJqcXFCcHVwN3ZRbkpxNzNXd0VrVDZ3Ymt4YklGV2dKMmVXQ055ejE3RXNTQ0xHNm15Y1FEYVVVSGs0aWxlUTZNNmlmWm1uTmNhQmNsQ2FBaVk1cmdkSktWVm1VcGlVckQ3cFpQU3k5WVlVb0c1S0gyUdIB6wFBVV95cUxPdHUyNnROVjM3RHl2a2lUT2k2eWsyRFFRWVFjaV9SZ2hKY3NublpzOWdvR2pHZlZmelJyU0xrRHMxZTRJRF91MmwzeVBfb05RdnIwUHl0bUFFSmw1MDl4N2E3Ri1jZFNyTlEwa25PZlVrMzcwcGk0RExMM3dQeDhjTWp0Y2djSTVkOHhPZ2RrOGgzU21ieWhNeGxtRy02a19ubXhGXzNNcXpla0hrY0duX2xYSHhQM3l4emh2eC1qYmE2Qk1yT1R6S0dBMGxOTTNYekZ2MkZZOUVET080OERMRTJyRmJqZ05IOTRr?oc=5) — See listing (score: 0)
-- [GST on corporate guarantees without any consideration: Sterlite Power Transmission Limited & Ors. V. Union of India & Ors., Delhi High Court](https://cms-induslaw.com/en/ind/publication/gst-on-corporate-guarantees-without-any-consideration-sterlite-power-transmission-limited-ors.-v.-union-of-india-ors.-delhi-high-court) — IndusLaw (score: 1)
+- [Inside Sales](https://internshala.com/internship/detail/inside-sales-internship-in-bangalore-at-promatrix-technologies-private-limited1797931328) — PROMATRIX TECHNOLOGIES PRIVATE LIMITED (score: 1)
+- [Law/Legal](https://internshala.com/internship/detail/law-legal-internship-in-delhi-at-priyanshi-baheti1798192794) — Priyanshi  Baheti (score: 4)
+- [CfP: International Seminar on Weavers’ Rights and Cultural Identity by GLC Trivandrum [Hybrid; Jan 20–22, 2027]: Submit by Jan 3](https://www.lawctopus.com/call-for-papers-glc-trivandrum-international-seminar-2027/) — See listing (score: 2)
+- [Legal Affairs Internship Opportunity at UNCITRAL, United Nations, Vienna, Austria [2–6 Months; Unpaid; Full-Time]: Apply by Jan 12](https://www.lawctopus.com/uncitral-legal-internship-2027-vienna/) — See listing (score: 2)
+- [Lawctopus’ 3-Month-Long Online Certificate Course on ‘AI for Legal Professionals’ [Feb 1, 2027-April 30, 2027]: Register by Dec 28! Build Your AI Super Junior](https://www.lawctopus.com/online-certificate-course-ai-for-legal-professionals/) — See listing (score: 3)
+- [Internship Opportunity at Sandhu Law Offices, Punjab [Offline & Virtual; 1 Month]: Apply by Jan 4](https://www.lawctopus.com/internship-opportunity-at-sandhu-law-offices-punjab-offline-virtual-1-month-apply-by-jan-4/) — See listing (score: 4)
+- [Lawctopus’ Self-Paced Course: ‘Mastering Legal Drafting for High-Paying Roles’ (Recorded Edition): Register by December 28!](https://www.lawctopus.com/lawctopus-self-paced-course-mastering-legal-drafting-for-high-paying-roles/) — See listing (score: 3)
+- [International law is not power’s only victim: What I tried to teach my students about law and power](https://www.barandbench.com/columns/international-law-is-not-powers-only-victim-what-i-tried-to-teach-my-students-about-law-and-power) — See listing (score: 0)
+- [Additional Public Prosecutors Vacancy At Bharuch District, Gujarat - Live Law](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdUEtLXRCMWhpSU5Gb0J1c0VJVXljS2NWa3VtWWUzdkFhTm5GNE84bDkxVTFmQWpmNE1BNjdRanFmcXNYN2F5QkxjQWVzQlVlazhma0x6QU1GaHNSVGxFNnJzaHg4aWtjTllZZmk2d0IyWDNMNzdZX1g3Y3hBMjZ5amtEX2VjNjZmU0NyT3dyR3oxSEl4Z3V3bEtwaE4xUnRMQl91QmFJNHY2d2fSAbABQVVfeXFMTjJ4bzNaUzVFMndjOGIyTW9VUHlnWG1uTXFPalZham9meGppcmROTzE2bDB2elJTUEEyZGRUQ25GalA4NDN4SHY2TWllMFhhbE9XT0wwWjlnc041alVibFN5Szh1U0lRVE5rUlQwSlJVR0R2VWVxYUR2aVo5T1A1SU8xMlNmMW1YWXdEY0pCQmhpdk9vdXZXUm1WZXVBcXo4a1ZESWhEOWRXOV9EM3ZDTUk?oc=5) — See listing (score: 1)
+- [Law Officer (Contractual) Vacancy At Divisional Commissioner's Office Amravati - Live Law](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObzBVaGhTQ0wwYVpHbThSQTBLRkJOQVlIbV93WlQ4X2RJamx2MW9yakdLNXRlLUtOOEx1VXdCYlo2Ujl6MHNZUENMbGRNZXJGdVJyczBSbXRvbWd3elA3UVlPNkthVjFMT3BsdFNTVTJzS2JEZktPNVVjODROWTI5VmxhRFdtRE1xakllZmxMT1FraWpNa0pYQTZEZFFFa0JtRUJMa0xHSGlPR1pjeW53b1JCaktpSEd40gG-AUFVX3lxTE1qWmJBMFg4VWdLTlRTcWZOcFFraFZCaWVsZmhwbFVYbGo3TlZCUGVGbXhQSW1mYUNCSllfYkQtQXl0MVF1NTJYNGh1c0hmZHFPcGgxMVcxSTNWaG82Vm1WOGdtNFd6bWhBSnVsQ3FFY1dlYW9NYmVDUTRpN3Y4NFZkUmNKRllVRTloTFB4QjdwRjFrdFFjLUxObGhHWHdJd3VfX3oxT19aWFd1MXZNclF3XzdWZERfS0Frd1o4enc?oc=5) — See listing (score: 4)
+- [Para Legal Volunteers (PLVs)/Nyaya Adhikar Mitra Vacancy At District Legal Services Authority, Boudh - Live Law](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ1NVU0lMQWlWaEd5Y2t5cDU2aDQyakVYTnVUMTZzTm00SFZCYjQzWUs0VkRRSnY5WXZBdHRaak16dVpXejhHNnMzelhjdGsyenJPcEZoTUdtcFViX3FmWDBKaHFrVk5ZMC13aGpKLUZ2OXNFSl9DU1ZXYlFOUTV4ZDlXdS1CX2hLclZUTzlqRWxjSnJWZkVqNmpOdmlMbkk1cHVPYnh0WDZnUkVpdGk3R1RVaGdrLWhBVlVDMk1IN3lwVkU5MHY4end6U3F4bXBZTkR1cdIB2gFBVV95cUxQWjRmclNZMXJ6aDZGQnExNURMQjBiSk1yUWZtc1VZcFIyYTkwVy1WeC01RWxkRV95cHA2ZVFrRnpxWUpxN1o3MzVFSUJxSTdfZ2NoNlVyUUc3cHhzVGFONVp3QnNRN1E3b0RVQXFpUU1QMmRtbDRUYjFJbFFDc29naEhyM3I5SlpjYnV6aDgyM1ltX2RtbnpxS2ZNVkw0YzNid0o3aUNJbDl6VzJkcTNObkl0SGFGcWZhWFlXN29sZENXT3ZwdVFEbFNYTWJwWnNwaWdOcXhySWR6UQ?oc=5) — See listing (score: 1)
+- [S&R Associates provides pro bono legislative drafting assistance for Keralam Senior Citizens’ (Care and Protection of Rights) Act, 2026](https://www.scconline.com/blog/post/2026/12/26/sr-associates-keralam-senior-citizens-act-2026/) — See listing (score: 2)
+- [S&R Associates represents Citigroup in three simultaneous open offers by RHI Magnesita for acquisition of stakes in Vesuvius India and Foseco entities](https://www.scconline.com/blog/post/2026/12/25/sr-associates-citigroup-rhi-magnesita-three-indian-open-offers/) — See listing (score: 2)
+- [GST on Corporate Guarantees without any consideration: Sterlite Power Transmission Limited & Ors. v. Union of India & Ors., Delhi High Court](https://cms-induslaw.com/en/ind/publication/gst-on-corporate-guarantees-without-any-consideration-sterlite-power-transmission-limited-ors.-v.-union-of-india-ors.-delhi-high-court) — IndusLaw (score: 1)
 
 </details>
