@@ -1,80 +1,4 @@
 {
-  "94a5e51f84150a26": {
-    "first_seen": "2026-10-28T09:21:37.961022+00:00",
-    "title": "Accounts"
-  },
-  "f6f15d965e88cf92": {
-    "first_seen": "2026-10-28T09:21:37.961034+00:00",
-    "title": "Equity Analyst"
-  },
-  "689cf1391c5cb657": {
-    "first_seen": "2026-10-28T09:21:37.961105+00:00",
-    "title": "Creative Strategist"
-  },
-  "03ac475eda6c4e1e": {
-    "first_seen": "2026-10-28T09:21:37.961113+00:00",
-    "title": "Influencer Marketing"
-  },
-  "3ff12e59e238c52f": {
-    "first_seen": "2026-10-28T09:21:37.961119+00:00",
-    "title": "Internal Audit"
-  },
-  "d6eeb3ca191d3c66": {
-    "first_seen": "2026-10-28T09:21:37.961122+00:00",
-    "title": "Finance"
-  },
-  "5276abb0669a86a7": {
-    "first_seen": "2026-10-28T09:21:37.961125+00:00",
-    "title": "Apparel Merchandising"
-  },
-  "f76609da1918e6e9": {
-    "first_seen": "2026-10-28T09:21:37.961179+00:00",
-    "title": "JOB POST: Associate at Chambers of Shashi Pratap Singh, Delhi [0 – 1 PQE; Offline]: Apply Now!"
-  },
-  "bbb0048a73fc11cb": {
-    "first_seen": "2026-10-28T09:21:37.961182+00:00",
-    "title": "JOB POST: Senior Associate at INDIALAW LLP, Multiple Locations [5 PQE; Offline]: Apply Now!"
-  },
-  "2e96e85801e809aa": {
-    "first_seen": "2026-10-28T09:21:37.961185+00:00",
-    "title": "JOB POST: Associate – Corporate at Tempus Law Associates, Hyderabad [2+ PQE; Offline]: Apply Now!"
-  },
-  "eeae4ac37c2796ac": {
-    "first_seen": "2026-10-28T09:21:37.961188+00:00",
-    "title": "JOB POST: Senior Associates at Mansukhlal Hiralal & Co, Mumbai [5 – 6 PQE; Offline]: Apply Now!"
-  },
-  "f80b4bd7b98fed54": {
-    "first_seen": "2026-10-28T09:21:37.961190+00:00",
-    "title": "JOB POST: Litigation Team Member – IPR at Sagar Chandra & Associates, Delhi [0 – 2 PQE; Offline]: Apply Now!"
-  },
-  "b9ced4f8c6b5bea4": {
-    "first_seen": "2026-10-28T09:21:37.961192+00:00",
-    "title": "JOB POST: Young Professional (Legal) at Ministry of Defence: Apply by Oct 30!"
-  },
-  "ab39807931870b47": {
-    "first_seen": "2026-10-28T09:21:37.961195+00:00",
-    "title": "CfP: One-Day National Conference on “Contemporary Legal Challenges and Judicial Responses” by RNB Global University, Bikaner [Nov 6; Online]: Submit by Nov 4"
-  },
-  "b9b68f1555e24988": {
-    "first_seen": "2026-10-28T09:21:37.961205+00:00",
-    "title": "Senior Associate (Office Support)-Law Vacancy At NPCC Limited - Live Law"
-  },
-  "3422fee0b457b097": {
-    "first_seen": "2026-10-28T09:21:37.961212+00:00",
-    "title": "Research Scholar Vacancy At Rajasthan State Judicial Academy - Live Law"
-  },
-  "a5ab9a0fcffd9d8f": {
-    "first_seen": "2026-10-28T09:21:37.961222+00:00",
-    "title": "Consultant (Placement & Career Development) Vacancy At National Law University, Delhi - Live Law"
-  },
-  "f92a7479b08504ba": {
-    "first_seen": "2026-10-28T09:21:37.961225+00:00",
-    "title": "Professor (Law) And Associate Professor (Law) Vacancy At National Law School Of India University (NLSIU) - Live Law"
-  },
-  "71a4a6ae85ee4904": {
-    "first_seen": "2026-10-28T09:21:37.961231+00:00",
-    "title": "Senior Counsel (Corporate Legal) Vacancy At Tata Communications Limited - Live Law"
-  },
   "1e65abd88b162ab2": {
     "first_seen": "2026-10-29T09:27:10.402659+00:00",
     "title": "Legal"
@@ -6050,5 +5974,61 @@
   "95ba74f0dcc1c6c7": {
     "first_seen": "2026-12-26T09:33:06.565454+00:00",
     "title": "GST on Corporate Guarantees without any consideration: Sterlite Power Transmission Limited & Ors. v. Union of India & Ors., Delhi High Court"
+  },
+  "bc51c88dd2d116e6": {
+    "first_seen": "2026-12-27T09:52:16.668507+00:00",
+    "title": "Corporate Communications"
+  },
+  "6779174831b3b8c1": {
+    "first_seen": "2026-12-27T09:52:16.668527+00:00",
+    "title": "Finance Executive"
+  },
+  "e8bfc07343012513": {
+    "first_seen": "2026-12-27T09:52:16.668532+00:00",
+    "title": "Project Assistant"
+  },
+  "dd125a9ce34ceec4": {
+    "first_seen": "2026-12-27T09:52:16.668536+00:00",
+    "title": "Immigration Consultant"
+  },
+  "06b4a4fa683b0f65": {
+    "first_seen": "2026-12-27T09:52:16.668645+00:00",
+    "title": "Finance Research Analyst"
+  },
+  "f4772ce86dc3a127": {
+    "first_seen": "2026-12-27T09:52:16.668649+00:00",
+    "title": "Copywriting"
+  },
+  "65772adc94bce587": {
+    "first_seen": "2026-12-27T09:52:16.668654+00:00",
+    "title": "AI Data Analytics"
+  },
+  "7327ef93cfae193b": {
+    "first_seen": "2026-12-27T09:52:16.668658+00:00",
+    "title": "Finance Equity Analyst"
+  },
+  "0f0ab2e24e53532d": {
+    "first_seen": "2026-12-27T09:52:16.668724+00:00",
+    "title": "1st National Blog Writing Competition, 2026 by CPLS and MDRC at HPNLU, Shimla [Cash Prizes, Publication and Internship]: Submit by Dec 27"
+  },
+  "ed6f795799a68ce1": {
+    "first_seen": "2026-12-27T09:52:16.668728+00:00",
+    "title": "JOB POST: Junior Advocates at GNP Legal, Mumbai [3 Vacancies; 2+ Years’ Experience]: Apply Now!"
+  },
+  "e387fbed0eacf052": {
+    "first_seen": "2026-12-27T09:52:16.668734+00:00",
+    "title": "JOB POST: Litigation Associate at 3Sixty Law Group, Gurugram [1+ PQE; Offline]: Apply by Dec 28"
+  },
+  "f88958c1b38a5ac9": {
+    "first_seen": "2026-12-27T09:52:16.668740+00:00",
+    "title": "JOB POST: Junior Litigation Associate at Horizon Associates, Delhi [0–2 Years’ Experience; Immediate Joining]: Apply Now!"
+  },
+  "5fd5aa9dd210d9bf": {
+    "first_seen": "2026-12-27T09:52:16.668779+00:00",
+    "title": "Law Officer Vacancy At Bureau of Civil Aviation Security - Live Law"
+  },
+  "2a2cc5908ae4337e": {
+    "first_seen": "2026-12-27T09:52:16.668788+00:00",
+    "title": "Professor-Cum-Dean And Assistant Professor Vacancy At The India International Institute Of Democracy And... - Live Law"
   }
 }
